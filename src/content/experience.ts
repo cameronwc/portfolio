@@ -140,13 +140,15 @@ export const earlierRoles: Role[] = [
     },
     bullets: [
       "Promoted from DevSecOps Engineer to Senior in four months and became lead security engineer for Aetna Health DevSecOps, supporting 4,000+ engineers on secure CI/CD, containers, architecture reviews and audits.",
+      "Led and grew the DevSecOps team: hired junior engineers and mentored them into senior DevSecOps engineers.",
       "Built a single portal for configuring every security tool (SAST, DAST, SCA, container and mobile scanning): a React application on AWS, with the automation microservices behind it in Python and Node.js.",
       "Integrated and administered Checkmarx, Snyk, Nexus IQ, Prisma Cloud Compute, OWASP ZAP and Data Theorem, and built an ELK-based SIEM into CVS infrastructure.",
-      "Stood up an operations analyst team for the vulnerability management program, including documentation, hiring and training. Ran technical interviews for DevSecOps engineers and security analysts.",
+      "Stood up an operations analyst team for the vulnerability management program, including documentation, hiring and training.",
       "Worked with GRC to define and meet HIPAA and PCI DSS controls. Maintained the secure-by-default Docker images and CircleCI orbs that product teams built on.",
     ],
     resume: [
       "Promoted from DevSecOps Engineer in four months to lead security engineer for Aetna Health DevSecOps, supporting 4,000+ engineers on secure CI/CD, containers, architecture reviews and audits.",
+      "Led and grew the DevSecOps team: hired and mentored junior engineers who went on to become senior DevSecOps engineers.",
       "Built a single portal (React on AWS, Python and Node.js microservices) for configuring every security tool: SAST, DAST, SCA, container and mobile scanning.",
       "Integrated and administered Checkmarx, Snyk, Nexus IQ, Prisma Cloud Compute, OWASP ZAP and Data Theorem; built an ELK-based SIEM.",
       "Stood up an operations analyst team for vulnerability management (documentation, hiring, training) and worked with GRC on HIPAA and PCI DSS controls.",
