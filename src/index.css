@@ -2,121 +2,116 @@
 @tailwind components;
 @tailwind utilities;
 
+/* Colour tokens as RGB triplets so Tailwind opacity modifiers work */
 :root {
-  color-scheme: dark;
+  color-scheme: light dark;
+  --page: 250 248 243;
+  --surface: 255 255 255;
+  --ink: 22 33 58;
+  --muted: 85 96 122;
+  --line: 228 223 211;
+  --accent: 14 94 102;
+  --on-accent: 255 255 255;
 }
 
-/* Non-static scroll root so Framer Motion useScroll target offsets resolve */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --page: 16 21 31;
+    --surface: 23 29 42;
+    --ink: 237 234 227;
+    --muted: 166 174 192;
+    --line: 44 52 68;
+    --accent: 116 201 208;
+    --on-accent: 11 22 32;
+  }
+}
+
+/* The resume always renders dark-on-white, whatever the system theme */
+:root[data-theme="light"] {
+  color-scheme: light;
+  --page: 255 255 255;
+  --surface: 255 255 255;
+  --ink: 22 33 58;
+  --muted: 70 80 104;
+  --line: 214 210 200;
+  --accent: 14 94 102;
+  --on-accent: 255 255 255;
+}
+
+/* Non-static scroll root so Framer Motion scroll offsets resolve */
 html {
   position: relative;
+  -webkit-text-size-adjust: 100%;
 }
 
 body {
-  @apply bg-gray-950 font-sans text-white antialiased;
+  @apply bg-page font-sans text-ink antialiased;
 }
 
-/* Dot grid background */
-.dot-grid {
-  background-image: radial-gradient(
-    circle,
-    rgba(148, 163, 184, 0.07) 1px,
-    transparent 1px
-  );
-  background-size: 24px 24px;
+h1,
+h2,
+h3 {
+  text-wrap: balance;
 }
 
-/* Scanline overlay — security ops aesthetic, hero only */
-.scanlines {
-  background-image: repeating-linear-gradient(
-    0deg,
-    rgba(255, 255, 255, 0.02) 0px,
-    rgba(255, 255, 255, 0.02) 1px,
-    transparent 1px,
-    transparent 3px
-  );
+p,
+li {
+  overflow-wrap: break-word;
 }
 
-/* Reusable glow + glass utilities */
-.glow {
-  box-shadow: 0 0 24px rgba(6, 182, 212, 0.25);
+@layer components {
+  .section-container {
+    @apply mx-auto w-full max-w-[1120px] px-5 sm:px-8;
+  }
+
+  .section {
+    @apply border-t border-line py-16 sm:py-24;
+  }
+
+  .prose-measure {
+    @apply max-w-[720px];
+  }
+
+  .eyebrow {
+    @apply text-sm font-medium text-accent;
+  }
+
+  .section-title {
+    @apply mt-3 font-serif text-3xl font-semibold leading-tight tracking-tight text-ink sm:text-4xl;
+  }
+
+  .card {
+    @apply rounded-xl border border-line bg-surface p-6 sm:p-7;
+  }
+
+  .btn-primary {
+    @apply inline-flex min-h-[44px] items-center justify-center rounded-lg bg-accent px-6 py-2.5 text-sm font-semibold text-on-accent transition-opacity hover:opacity-90;
+  }
+
+  .btn-secondary {
+    @apply inline-flex min-h-[44px] items-center justify-center rounded-lg border border-ink/25 px-6 py-2.5 text-sm font-semibold text-ink transition-colors hover:border-ink/60;
+  }
+
+  .text-link {
+    @apply font-medium text-accent underline decoration-accent/40 underline-offset-4 transition-colors hover:decoration-accent;
+  }
+
+  .bullets {
+    @apply space-y-2 text-[0.95rem] leading-relaxed text-ink/85;
+  }
+
+  .bullets > li {
+    @apply relative pl-4;
+  }
+
+  .bullets > li::before {
+    content: "";
+    @apply absolute left-0 top-[0.7em] h-1 w-1 rounded-full bg-accent/70;
+  }
 }
 
-.glass {
-  @apply border border-white/10 bg-white/5 backdrop-blur;
-}
-
-/* Section container */
-.section-container {
-  @apply mx-auto max-w-6xl px-6 sm:px-8 lg:px-12;
-}
-
-/* Custom scrollbar */
-::-webkit-scrollbar {
-  width: 6px;
-}
-
-::-webkit-scrollbar-track {
-  background: #030712;
-}
-
-::-webkit-scrollbar-thumb {
-  background: #1e293b;
-  border-radius: 3px;
-}
-
-::-webkit-scrollbar-thumb:hover {
-  background: #334155;
-}
-
-/* Selection */
 ::selection {
-  background: rgba(6, 182, 212, 0.3);
-  color: white;
-}
-
-/* Rotating conic-gradient border for featured cards */
-@property --border-angle {
-  syntax: "<angle>";
-  inherits: false;
-  initial-value: 0deg;
-}
-
-.gradient-border {
-  position: relative;
-}
-
-.gradient-border::before {
-  content: "";
-  position: absolute;
-  inset: -1px;
-  border-radius: inherit;
-  padding: 1px;
-  background: conic-gradient(
-    from var(--border-angle),
-    rgba(6, 182, 212, 0.5),
-    transparent 25%,
-    transparent 75%,
-    rgba(6, 182, 212, 0.5)
-  );
-  -webkit-mask:
-    linear-gradient(#fff 0 0) content-box,
-    linear-gradient(#fff 0 0);
-  -webkit-mask-composite: xor;
-  mask-composite: exclude;
-  animation: border-rotate 7s linear infinite;
-  pointer-events: none;
-}
-
-@keyframes border-rotate {
-  to {
-    --border-angle: 360deg;
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .gradient-border::before {
-    animation: none;
-  }
+  background: rgb(var(--accent) / 0.2);
 }
 
 /* Skip link — visible only on keyboard focus */
@@ -126,27 +121,19 @@ body {
   left: 16px;
   z-index: 100;
   border-radius: 8px;
-  background: #06b6d4;
+  background: rgb(var(--accent));
   padding: 10px 16px;
   font-size: 14px;
   font-weight: 600;
-  color: #030712;
-  transition: top 0.2s ease;
+  color: rgb(var(--on-accent));
 }
 
 .skip-link:focus {
   top: 16px;
 }
 
-/* Keyboard focus rings — outlines follow each element's own border-radius */
 a:focus-visible,
 button:focus-visible {
-  outline: 2px solid #22d3ee;
+  outline: 2px solid rgb(var(--accent));
   outline-offset: 2px;
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .skip-link {
-    transition: none;
-  }
 }
