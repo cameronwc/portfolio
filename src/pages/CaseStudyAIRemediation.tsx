@@ -1,13 +1,13 @@
-import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
 import { PageTransition } from "../components/PageTransition";
 import { ArchitectureDiagram } from "../components/ArchitectureDiagram";
+import { Reveal } from "../components/Reveal";
 import { usePageMeta } from "../hooks/usePageMeta";
 
-const META_CHIPS = [
-  { label: "Role", value: "Architect & Lead" },
+const META = [
+  { label: "Role", value: "Architect and lead" },
   { label: "Company", value: "Wellthy" },
-  { label: "Stack", value: "Claude API · CircleCI · Python" },
+  { label: "Stack", value: "Claude API, CircleCI, Python" },
 ];
 
 const STEPS = [
@@ -33,12 +33,11 @@ const STEPS = [
   },
 ];
 
-const fadeUp = {
-  initial: { opacity: 0, y: 24 },
-  whileInView: { opacity: 1, y: 0 },
-  viewport: { once: true, amount: 0.3 },
-  transition: { duration: 0.6 },
-} as const;
+const OUTCOMES = [
+  { value: "99.9%+", label: "fixed within SLA in 2026" },
+  { value: "~3x", label: "faster average fix time than 2025" },
+  { value: "5x", label: "more findings, same headcount" },
+];
 
 export function CaseStudyAIRemediation() {
   usePageMeta(
@@ -48,195 +47,121 @@ export function CaseStudyAIRemediation() {
 
   return (
     <PageTransition>
-      {/* Hero */}
-      <section className="relative overflow-hidden pt-32 pb-16 sm:pt-40 sm:pb-20">
-        <div className="pointer-events-none absolute inset-0">
-          <div className="absolute left-1/2 top-0 h-[400px] w-[700px] -translate-x-1/2 -translate-y-1/3 rounded-full bg-accent-500/[0.07] blur-[120px]" />
-          <div className="scanlines absolute inset-0" />
-        </div>
-        <div className="section-container relative z-10">
-          <motion.p
-            className="font-mono text-sm tracking-[0.3em] text-accent-400"
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8, ease: "easeOut" }}
-          >
-            CASE STUDY
-          </motion.p>
-          <motion.h1
-            className="mt-6 max-w-3xl text-4xl font-extrabold tracking-tight text-white sm:text-6xl"
-            initial={{ opacity: 0, y: 30 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8, delay: 0.15, ease: "easeOut" }}
-          >
-            AI-Powered Vulnerability Remediation
-          </motion.h1>
-          <motion.p
-            className="mt-6 max-w-2xl text-lg leading-relaxed text-slate-400"
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8, delay: 0.3, ease: "easeOut" }}
-          >
+      <article>
+        <header className="section-container pb-12 pt-10 sm:pb-16 sm:pt-16">
+          <Link to="/#work" className="text-link inline-flex min-h-[44px] items-center text-sm">
+            ← Selected work
+          </Link>
+          <p className="eyebrow mt-4">Case study</p>
+          <h1 className="mt-3 max-w-3xl font-serif text-4xl font-semibold leading-[1.1] tracking-tight text-ink sm:text-5xl lg:text-6xl">
+            AI-powered vulnerability remediation
+          </h1>
+          <p className="prose-measure mt-6 text-lg leading-relaxed text-muted">
             An automated pipeline that detects open vulnerability tickets,
-            analyzes the affected codebase, and generates fix pull requests —
+            analyzes the affected codebase, and generates fix pull requests,
             keeping remediation ahead of strict SLAs without pulling engineers
             off product work.
-          </motion.p>
-          <motion.div
-            className="mt-8 flex flex-wrap gap-3"
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8, delay: 0.45, ease: "easeOut" }}
-          >
-            {META_CHIPS.map((chip) => (
-              <span
-                key={chip.label}
-                className="rounded-md border border-white/[0.08] bg-white/[0.03] px-3 py-1.5 text-xs text-slate-300"
-              >
-                <span className="font-mono text-accent-400">{chip.label}</span>
-                {" — "}
-                {chip.value}
-              </span>
+          </p>
+          <dl className="mt-8 flex flex-col gap-x-10 gap-y-3 border-t border-line pt-5 sm:flex-row">
+            {META.map((item) => (
+              <div key={item.label}>
+                <dt className="text-sm text-muted">{item.label}</dt>
+                <dd className="font-medium text-ink">{item.value}</dd>
+              </div>
             ))}
-          </motion.div>
-        </div>
-      </section>
+          </dl>
+        </header>
 
-      {/* Problem */}
-      <section className="border-t border-white/[0.06] py-16 sm:py-24">
-        <div className="section-container">
-          <motion.div {...fadeUp}>
-            <h2 className="font-mono text-sm tracking-[0.2em] text-accent-400">
-              THE PROBLEM
-            </h2>
-            <div className="mt-6 max-w-3xl space-y-4 leading-relaxed text-slate-400">
+        <section className="section">
+          <div className="section-container">
+            <h2 className="eyebrow">The problem</h2>
+            <div className="prose-measure mt-5 space-y-4 text-lg leading-relaxed text-ink/85">
               <p>
-                Wellthy's security program holds critical and high-severity
-                vulnerabilities to a 0-day mean time to remediation — findings
-                are patched the day they surface. On a healthcare platform
-                handling sensitive caregiver data, that bar is non-negotiable.
+                Wellthy's security program holds every vulnerability to a fix
+                deadline. On a healthcare platform handling sensitive member
+                data, that bar is non-negotiable.
               </p>
               <p>
                 But as the automated vulnerability pipeline matured, detection
-                outpaced human capacity. Every finding pushed to the
-                centralized ticketing system needed an engineer to read it,
+                outpaced human capacity: findings grew 5x in a year. Every one
+                pushed to the ticketing system needed an engineer to read it,
                 find the affected code, write a patch, and shepherd it through
-                review — across 7+ engineering teams with their own roadmaps.
-                The bottleneck wasn't finding vulnerabilities. It was fixing
-                them.
+                review, across product teams with their own roadmaps and a
+                security team of one. The bottleneck wasn't finding
+                vulnerabilities. It was fixing them.
               </p>
             </div>
-          </motion.div>
-        </div>
-      </section>
-
-      {/* Architecture */}
-      <section className="border-t border-white/[0.06] py-16 sm:py-24">
-        <div className="section-container">
-          <motion.div {...fadeUp}>
-            <p className="font-mono text-sm tracking-[0.2em] text-accent-400">
-              THE SYSTEM
-            </p>
-            <h2 className="mt-4 text-2xl font-bold tracking-tight text-white sm:text-3xl">
-              Detection to pull request, end to end.
-            </h2>
-          </motion.div>
-          <div className="mt-12">
-            <ArchitectureDiagram />
           </div>
-        </div>
-      </section>
+        </section>
 
-      {/* How it works */}
-      <section className="border-t border-white/[0.06] py-16 sm:py-24">
-        <div className="section-container">
-          <motion.div {...fadeUp}>
-            <h2 className="font-mono text-sm tracking-[0.2em] text-accent-400">
-              HOW IT WORKS
-            </h2>
-          </motion.div>
-          <ol className="mt-10 max-w-3xl space-y-8">
-            {STEPS.map((step, index) => (
-              <motion.li
-                key={step.title}
-                className="flex gap-5"
-                initial={{ opacity: 0, y: 20 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true, amount: 0.4 }}
-                transition={{ duration: 0.5, delay: index * 0.08 }}
-              >
-                <span aria-hidden="true" className="mt-0.5 flex h-8 w-8 flex-none items-center justify-center rounded border border-accent-500/30 bg-accent-500/[0.06] font-mono text-sm text-accent-400">
-                  {String(index + 1).padStart(2, "0")}
-                </span>
-                <div>
-                  <h3 className="text-base font-semibold text-white">
-                    {step.title}
-                  </h3>
-                  <p className="mt-2 text-sm leading-relaxed text-slate-400">
-                    {step.body}
-                  </p>
+        <section className="section bg-surface">
+          <div className="section-container">
+            <p className="eyebrow">The system</p>
+            <h2 className="section-title">Detection to pull request, end to end.</h2>
+            <div className="mt-10">
+              <ArchitectureDiagram />
+            </div>
+          </div>
+        </section>
+
+        <section className="section">
+          <div className="section-container">
+            <h2 className="eyebrow">How it works</h2>
+            <ol className="prose-measure mt-8 space-y-7">
+              {STEPS.map((step, index) => (
+                <Reveal key={step.title}>
+                  <li className="flex gap-5">
+                    <span
+                      aria-hidden="true"
+                      className="flex h-9 w-9 flex-none items-center justify-center rounded-full border border-accent/50 font-serif text-base font-semibold text-accent"
+                    >
+                      {index + 1}
+                    </span>
+                    <div>
+                      <h3 className="font-serif text-xl font-semibold text-ink">
+                        {step.title}
+                      </h3>
+                      <p className="mt-1.5 leading-relaxed text-muted">{step.body}</p>
+                    </div>
+                  </li>
+                </Reveal>
+              ))}
+            </ol>
+          </div>
+        </section>
+
+        <section className="section bg-surface">
+          <div className="section-container">
+            <h2 className="eyebrow">Outcomes</h2>
+            <p className="prose-measure mt-5 text-lg leading-relaxed text-ink/85">
+              The system is part of how the security program kept fixing
+              vulnerabilities on time while the volume of findings grew and the
+              security team stayed at one person.
+            </p>
+            <dl className="mt-10 grid gap-8 sm:grid-cols-3">
+              {OUTCOMES.map((outcome) => (
+                <div key={outcome.label} className="flex flex-col border-t-2 border-accent pt-4">
+                  <dt className="order-2 mt-2 text-sm text-muted">{outcome.label}</dt>
+                  <dd className="order-1 font-serif text-4xl font-semibold leading-none text-ink sm:text-5xl">
+                    {outcome.value}
+                  </dd>
                 </div>
-              </motion.li>
-            ))}
-          </ol>
-        </div>
-      </section>
+              ))}
+            </dl>
+          </div>
+        </section>
 
-      {/* Outcomes */}
-      <section className="border-t border-white/[0.06] py-16 sm:py-24">
-        <div className="section-container">
-          <motion.div {...fadeUp}>
-            <h2 className="font-mono text-sm tracking-[0.2em] text-accent-400">
-              OUTCOMES
-            </h2>
-            <div className="mt-6 max-w-3xl space-y-4 leading-relaxed text-slate-400">
-              <p>
-                The system runs as part of the security program that maintained
-                a 0-day mean time to remediation for all critical and
-                high-severity vulnerabilities, with full security coverage
-                across 7+ engineering teams — without growing the security
-                team.
-              </p>
-            </div>
-            <div className="mt-10 flex flex-wrap gap-10">
-              <div>
-                <span className="text-3xl font-bold text-white sm:text-4xl">
-                  0-day
-                </span>
-                <p className="mt-1 font-mono text-xs uppercase tracking-[0.2em] text-accent-400">
-                  MTTR maintained
-                </p>
-              </div>
-              <div>
-                <span className="text-3xl font-bold text-white sm:text-4xl">
-                  7+
-                </span>
-                <p className="mt-1 font-mono text-xs uppercase tracking-[0.2em] text-accent-400">
-                  Teams covered
-                </p>
-              </div>
-            </div>
-          </motion.div>
-        </div>
-      </section>
-
-      {/* CTA */}
-      <section className="border-t border-white/[0.06] py-16 sm:py-24">
-        <div className="section-container flex flex-wrap items-center gap-4">
-          <Link
-            to="/"
-            className="rounded-lg border border-white/[0.12] px-8 py-3.5 text-sm font-semibold text-slate-300 transition hover:border-accent-500/40 hover:text-white hover:shadow-[0_0_20px_rgba(6,182,212,0.25)]"
-          >
-            Back to home
-          </Link>
-          <Link
-            to="/#contact"
-            className="rounded-lg bg-accent-500 px-8 py-3.5 text-sm font-semibold text-gray-950 transition hover:bg-accent-400 hover:shadow-[0_0_28px_rgba(6,182,212,0.45)]"
-          >
-            Get In Touch
-          </Link>
-        </div>
-      </section>
+        <section className="section">
+          <div className="section-container flex flex-wrap gap-3">
+            <Link to="/#contact" className="btn-primary">
+              Get in touch
+            </Link>
+            <Link to="/" className="btn-secondary">
+              Back to home
+            </Link>
+          </div>
+        </section>
+      </article>
     </PageTransition>
   );
 }
