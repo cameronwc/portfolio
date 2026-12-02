@@ -29,7 +29,7 @@ export function Consulting() {
         <div className="mt-10 flex flex-col gap-6 sm:flex-row sm:items-center sm:justify-between">
           <p className="prose-measure text-sm leading-relaxed text-muted">
             <span className="font-medium text-ink">Past clients: </span>
-            {consulting.pastClients.join(", ")}.
+            {consulting.pastClients}
           </p>
           <a href={consulting.mailto} className="btn-primary flex-none">
             Ask about consulting

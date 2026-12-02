@@ -13,19 +13,13 @@ const projects = [
     name: "Home server platform",
     role: "Architect and operator",
     description:
-      "A 150TB Unraid virtualization and NAS environment for 80+ users, running 30+ Docker services including Bitwarden, Nextcloud and Home Assistant, with automated off-site backups and Cloudflare-protected ingress.",
+      "A 150TB virtualization and storage environment for 80+ users, running 30+ Docker services with off-site backups and Cloudflare-protected ingress.",
   },
   {
     name: "GraphQL-Cop",
     role: "Open-source contributor",
     description:
       "Added cookie authentication and a Dockerfile to the open-source GraphQL security scanner, so it can test authenticated endpoints inside CI pipelines.",
-  },
-  {
-    name: "Deauthentication detector",
-    role: "Hardware security",
-    description:
-      "A Raspberry Pi device that spots Wi-Fi deauthentication attacks and reports what it can about the source. Python, Node.js, MongoDB and Aircrack-ng.",
   },
 ];
 
@@ -57,7 +51,7 @@ export function Projects() {
           </Link>
         </Reveal>
 
-        <div className="mt-6 grid gap-6 sm:grid-cols-2">
+        <div className="mt-6 grid gap-6 md:grid-cols-3">
           {projects.map((project) => (
             <Reveal key={project.name} className="card flex flex-col">
               <p className="text-sm text-muted">{project.role}</p>

@@ -190,7 +190,6 @@ export const earlierRoles: Role[] = [
     ],
     resume: [
       "Ran a part-time consultancy alongside my degree, delivering security reviews, penetration tests and audits, plus full-stack web applications and CI/CD pipelines for small businesses.",
-      "Raised one client's lead conversion rate by 79%, worth $300k in added revenue.",
     ],
   },
 ];

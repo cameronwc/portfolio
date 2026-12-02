@@ -21,11 +21,6 @@ export const consulting = {
       body: "The technical side of SOC 2, HIPAA and customer security reviews: implementing controls, gathering evidence, scoping penetration tests and fixing what they find.",
     },
   ],
-  pastClients: [
-    "Resident Inspect",
-    "Innovative Property Solutions",
-    "Logan Cooper Counseling",
-    "Coast Party Rental",
-  ],
+  pastClients: "Small businesses in property, healthcare and events.",
   mailto: `mailto:${profile.email}?subject=Consulting`,
 };
