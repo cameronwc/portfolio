@@ -13,7 +13,7 @@ export const profile = {
   site: "https://cameroncooper.co",
   summary: [
     "Security engineer with 9+ years across DevSecOps, cloud security and application security.",
-    "I am the one-person DevSecOps team at Wellthy, a healthcare company of about 600 employees, and own security engineering end to end: cloud security, vulnerability management, AI and LLM security, software supply chain, incident response and compliance.",
+    "I am the one-person DevSecOps team at Wellthy, a healthcare company of about 600 employees, and own all of security engineering: cloud security, vulnerability management, AI and LLM security, software supply chain, incident response and compliance.",
     "I cover that scope by building AI agents and automation for the volume work. In 2026 the program handled 5x more findings than the year before with the same headcount, fixed 99.9%+ of them within SLA, and cut average fix time about 3x.",
   ],
 };

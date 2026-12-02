@@ -44,6 +44,12 @@ html {
   -webkit-text-size-adjust: 100%;
 }
 
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
 body {
   @apply bg-page font-sans text-ink antialiased;
 }
@@ -180,6 +186,13 @@ button:focus-visible {
   .resume {
     font-size: 9.5pt;
     line-height: 1.32;
+  }
+
+  /* Web fonts embed as Type 3 in Chrome's PDF, which some text extractors
+     (and so some resume scanners) read as broken words. Print in a core font. */
+  .resume,
+  .resume * {
+    font-family: Helvetica, Arial, sans-serif !important;
   }
 
   .resume-keep,

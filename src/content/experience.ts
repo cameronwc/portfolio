@@ -28,12 +28,12 @@ export const wellthy = {
     {
       name: "Cloud security platform",
       bullets: [
-        "Led two cloud security platform migrations end to end. In 2024 I ran proofs of concept on three CSPM vendors in live AWS environments, wrote the decision record and rolled out the winner. In 2026 I moved the company to Datadog Cloud Security, App and API Protection and Sensitive Data Scanner across every AWS account, every EKS cluster and Azure.",
+        "Led two cloud security platform migrations. In 2024 I ran proofs of concept on three CSPM vendors in live AWS environments, wrote the decision record and rolled out the winner. In 2026 I moved the company to Datadog Cloud Security, App and API Protection and Sensitive Data Scanner across every AWS account, every EKS cluster and Azure.",
         "Ran a two-week parity evaluation of one DevSecOps platform against five existing tools, covering SAST, SCA, secrets, SBOM, CSPM, Kubernetes runtime, image scanning and identity threats. It ended in a go/no-go recommendation that consolidated tooling.",
         "Replaced a vendor admission controller with Kubernetes Pod Security Admission, turned on IAM Access Analyzer unused-access findings to drive least privilege, and built the security posture dashboard that leadership reads.",
       ],
       resume: [
-        "Led two cloud security platform migrations end to end: evaluated three CSPM vendors in live AWS proofs of concept (2024), then moved the company to Datadog Cloud Security, App and API Protection and Sensitive Data Scanner across every AWS account, EKS cluster and Azure (2026).",
+        "Led two cloud security platform migrations: evaluated three CSPM vendors in live AWS proofs of concept (2024), then moved the company to Datadog Cloud Security, App and API Protection and Sensitive Data Scanner across every AWS account, EKS cluster and Azure (2026).",
         "Ran a two-week parity evaluation of one DevSecOps platform against five existing tools (SAST, SCA, secrets, SBOM, CSPM, Kubernetes runtime) that ended in a go/no-go decision and consolidated tooling.",
       ],
     },
@@ -55,12 +55,12 @@ export const wellthy = {
       bullets: [
         "Built the company's vulnerability management pipeline. Findings from code scanning, cloud, DAST, penetration tests and runtime land in one system with automatic tickets, SLAs, exceptions and monthly reporting.",
         "Added LLM enrichment to every finding, with PII redaction first: a risk summary, an owner and remediation guidance.",
-        "Architected an AI remediation system that picks up vulnerability tickets, analyzes the codebase and opens fix pull requests for engineers to review.",
+        "Designed an AI remediation system that picks up vulnerability tickets, analyzes the codebase and opens fix pull requests for engineers to review.",
         "Replaced the DAST scanner after testing six tools, and added GraphQL API security testing to CI.",
       ],
       resume: [
         "Built the vulnerability management pipeline: findings from GitHub Advanced Security, cloud, DAST, penetration tests and runtime flow into one system with automatic tickets, SLAs, exceptions and monthly reporting, enriched by an LLM with PII redaction.",
-        "Architected an AI remediation system on the Claude API that turns vulnerability tickets into fix pull requests for engineer review.",
+        "Designed an AI remediation system on the Claude API that turns vulnerability tickets into fix pull requests for engineer review.",
       ],
     },
     {
@@ -68,8 +68,8 @@ export const wellthy = {
       bullets: [
         "Rolled out container image signing and verification across company images, enforced in CI.",
         "Moved backend and core images to hardened base images after benchmarking vendors, and retired the legacy bases.",
-        "Built a Dependency-Track ecosystem fed by code scanning, cloud, Docker and CycloneDX SBOMs, with license enforcement, ownership mapping from CODEOWNERS to teams, automatic end-of-life tickets and SSO.",
-        "Remediated 420+ dependency and end-of-life vulnerabilities across Python, Node, OS and container layers, and ran fast stack-wide responses to critical and known-exploited CVEs across Kubernetes, serverless, Helm charts and vendor VMs.",
+        "Built a Dependency-Track setup fed by code scanning, cloud, Docker and CycloneDX SBOMs, with license enforcement, ownership mapping from CODEOWNERS to teams, automatic end-of-life tickets and SSO.",
+        "Remediated 420+ dependency and end-of-life vulnerabilities across Python, Node, OS and container layers, and responded quickly to critical and known-exploited CVEs across Kubernetes, serverless, Helm charts and vendor VMs.",
       ],
       resume: [
         "Rolled out container image signing and verification, moved core images to hardened base images, and built a Dependency-Track SBOM program with license enforcement, team ownership mapping and automatic end-of-life tickets.",
@@ -81,8 +81,8 @@ export const wellthy = {
       bullets: [
         "Led remediation of an API authorization issue: an audit of the whole codebase, a custom CodeQL query to catch the pattern, object-access logging, abuse alerting and webhook signature verification.",
         "Built session management and revocation, so users can see and end their own sessions, with admin and deactivation-triggered revocation, audit logging and email notifications.",
-        "Hardened the mobile release pipeline by rotating signing and distribution secrets and restricting what ships in mobile builds. Scrubbed PII and API keys from error telemetry.",
-        "Run every security incident end to end: triage, containment, root cause and the long-term fix. Founded the bug bounty program and resolve every researcher report.",
+        "Hardened the mobile release pipeline and removed sensitive data from error telemetry.",
+        "Run every security incident from triage and containment through root cause and the long-term fix. Started the bug bounty program and resolve every researcher report.",
       ],
       resume: [
         "Led remediation of an API authorization issue (codebase-wide audit, custom CodeQL query, object-access logging, abuse alerting) and built user session management and revocation.",
@@ -106,11 +106,11 @@ export const wellthy = {
         "Ran the annual third-party penetration tests from 2023 to 2026 across web, iOS, Android and AI scope: vendor selection, rules of engagement, triage and retest.",
         "Built the company threat model with data-flow and auth diagrams across all product teams, and fed the mitigations into development.",
         "Chose the security training platform and integrated it with the HRIS to track completion. Primary contact for customer security questionnaires and vendor audits, and negotiator on security vendor contracts.",
-        "Built monitoring and detection across Sumo Logic, Datadog, PagerDuty and Incident.io, including admin privilege changes, API abuse and audit logging for staff impersonation.",
+        "Built monitoring and detection across Sumo Logic, Datadog, PagerDuty and Incident.io, including admin privilege changes, API abuse and audit logging for privileged support access.",
       ],
       resume: [
         "Led and passed multiple SOC 2 Type II audits; ran annual third-party penetration tests 2023–2026 (web, iOS, Android, AI); supplied evidence for ISO 27001, NIST CSF and HIPAA.",
-        "Built the company threat model (STRIDE) across all product teams, the security training program and the bug bounty program; manage all security incidents end to end and negotiate security vendor contracts.",
+        "Built the company threat model (STRIDE) across all product teams, the security training program and the bug bounty program; manage all security incidents and negotiate security vendor contracts.",
       ],
     },
   ] satisfies Theme[],

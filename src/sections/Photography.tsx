@@ -16,8 +16,7 @@ export function Photography() {
             <p className="eyebrow">Photography</p>
             <h2 className="section-title">Away from the keyboard.</h2>
             <p className="prose-measure mt-3 leading-relaxed text-muted">
-              I carry a camera on every trip. It asks for the same patience as
-              security work, with better views.
+              I carry a camera on every trip.
             </p>
           </div>
           <a

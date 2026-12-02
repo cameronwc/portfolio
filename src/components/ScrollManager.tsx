@@ -17,7 +17,10 @@ export function ScrollManager() {
     const tryScroll = () => {
       const target = document.querySelector(hash);
       if (target) {
-        target.scrollIntoView({ behavior: "smooth" });
+        const reduceMotion = window.matchMedia(
+          "(prefers-reduced-motion: reduce)"
+        ).matches;
+        target.scrollIntoView({ behavior: reduceMotion ? "auto" : "smooth" });
         return;
       }
       if (frames++ < MAX_FRAMES) {

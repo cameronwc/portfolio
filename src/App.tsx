@@ -21,7 +21,7 @@ function App() {
   const location = useLocation();
 
   return (
-    <div className="relative overflow-x-hidden">
+    <div className="relative overflow-x-clip">
       <a href="#main" className="skip-link">Skip to content</a>
       <ScrollManager />
       <Navigation />

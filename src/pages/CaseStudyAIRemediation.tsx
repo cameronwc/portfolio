@@ -29,7 +29,7 @@ const STEPS = [
   },
   {
     title: "Human review",
-    body: "An engineer reviews, validates, and merges. The system accelerates remediation; accountability stays with people.",
+    body: "An engineer reviews, validates and merges every fix. Nothing ships without a person approving it.",
   },
 ];
 
@@ -79,7 +79,7 @@ export function CaseStudyAIRemediation() {
               <p>
                 Wellthy's security program holds every vulnerability to a fix
                 deadline. On a healthcare platform handling sensitive member
-                data, that bar is non-negotiable.
+                data, those deadlines are firm.
               </p>
               <p>
                 But as the automated vulnerability pipeline matured, detection
@@ -87,8 +87,7 @@ export function CaseStudyAIRemediation() {
                 pushed to the ticketing system needed an engineer to read it,
                 find the affected code, write a patch, and shepherd it through
                 review, across product teams with their own roadmaps and a
-                security team of one. The bottleneck wasn't finding
-                vulnerabilities. It was fixing them.
+                security team of one. Fixing them was the bottleneck.
               </p>
             </div>
           </div>
@@ -109,8 +108,8 @@ export function CaseStudyAIRemediation() {
             <h2 className="eyebrow">How it works</h2>
             <ol className="prose-measure mt-8 space-y-7">
               {STEPS.map((step, index) => (
-                <Reveal key={step.title}>
-                  <li className="flex gap-5">
+                <li key={step.title}>
+                  <Reveal className="flex gap-5">
                     <span
                       aria-hidden="true"
                       className="flex h-9 w-9 flex-none items-center justify-center rounded-full border border-accent/50 font-serif text-base font-semibold text-accent"
@@ -123,8 +122,8 @@ export function CaseStudyAIRemediation() {
                       </h3>
                       <p className="mt-1.5 leading-relaxed text-muted">{step.body}</p>
                     </div>
-                  </li>
-                </Reveal>
+                  </Reveal>
+                </li>
               ))}
             </ol>
           </div>

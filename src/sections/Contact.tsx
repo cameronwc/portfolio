@@ -10,7 +10,7 @@ export function Contact() {
           your security program?
         </h2>
         <p className="prose-measure mt-5 text-lg leading-relaxed text-muted">
-          Email is the fastest way to reach me. I reply to every serious note.
+          Email is the fastest way to reach me. I reply to every message.
         </p>
         <div className="mt-8 flex flex-wrap gap-3">
           <a href={`mailto:${profile.email}`} className="btn-primary break-all">

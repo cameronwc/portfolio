@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "tsc --noEmit && vite build && cp dist/index.html dist/404.html",
+    "build": "tsc --noEmit && vite build && cp dist/index.html dist/404.html && mkdir -p dist/resume dist/work/ai-remediation && cp dist/index.html dist/resume/index.html && cp dist/index.html dist/work/ai-remediation/index.html",
     "preview": "vite preview",
     "resume": "sh scripts/build-resume.sh"
   },
