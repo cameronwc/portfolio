@@ -62,9 +62,22 @@ export function Resume() {
     };
   }, []);
 
+  // Resume order differs from the site: the automation work leads
+  const resumeOrder = [
+    "Vulnerability management and automation",
+    "Leadership and influence",
+    "Cloud security platform",
+    "AI and LLM security",
+    "Incident response and application security",
+    "Software supply chain",
+    "Edge and resilience",
+    "Security program and compliance support",
+  ];
   const wellthyBullets = [
     wellthy.resumeLead,
-    ...wellthy.themes.flatMap((theme) => theme.resume),
+    ...resumeOrder.flatMap(
+      (name) => wellthy.themes.find((theme) => theme.name === name)?.resume ?? []
+    ),
   ];
 
   return (
@@ -137,6 +150,12 @@ export function Resume() {
                 </li>
               ))}
           </ul>
+
+          <SectionHeading>Publications</SectionHeading>
+          <p>
+            Author, Breaking into DevSecOps: A Practical Guide for Launching
+            Your Career in Secure Software Delivery
+          </p>
 
           <SectionHeading>Education</SectionHeading>
           <p>

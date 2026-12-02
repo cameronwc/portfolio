@@ -5,7 +5,7 @@ export const profile = {
   headline:
     "I built and run security engineering for a 600-person healthcare company, as one engineer with AI agents.",
   availability:
-    "Open to staff and principal security roles, and to consulting engagements.",
+    "Open to staff and principal security engineering roles.",
   email: "cameron.w.cooper@gmail.com",
   phone: "(719) 900-8036",
   linkedin: "https://www.linkedin.com/in/cameronwc",
@@ -13,8 +13,8 @@ export const profile = {
   site: "https://cameroncooper.co",
   summary: [
     "Security engineering lead with 7+ years full-time across DevSecOps, cloud security and application security, and security consulting work since 2017.",
-    "I am the only security engineer at Wellthy, a healthcare company of about 600 employees, where I built and own the engineering side of the security program, reporting to the CTO: cloud security, vulnerability management, AI and LLM security, software supply chain and incident response. I present security to the board, investors and the C-suite in person.",
-    "I cover that scope by building AI agents and automation for the volume work. In 2026 the program handled thousands of findings, 5x more than the year before with the same headcount, fixed 99.9%+ of them within SLA, and cut average fix time about 3x.",
+    "I am the only security engineer at Wellthy, a healthcare company of about 600 employees, where I built and own the engineering side of the security program: cloud security, vulnerability management, AI and LLM security, software supply chain and incident response. I present security to the board, investors and the C-suite in person.",
+    "I cover that scope by building AI agents and automation for the volume work. As the detection pipeline matured, findings grew 5x into the thousands a year; in 2026 the program still fixed 99.9%+ within severity-based SLAs and cut average fix time about 3x, with the same headcount.",
   ],
 };
 

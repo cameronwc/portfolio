@@ -41,7 +41,7 @@ export const wellthy = {
         "Primary contact for customer security questionnaires and vendor audits, and negotiator on security vendor contracts.",
       ],
       resume: [
-        "Report to the CTO and present security in person to the board of directors, investors and the C-suite; in the security leadership group, security findings I raised have changed product designs and roadmaps.",
+        "Present security in person to the board of directors, investors and the C-suite. Sit in the security leadership group with the CISO, CTO, compliance, IT and infrastructure leads, where issues I raised changed product designs and roadmaps. Primary contact for customer security questionnaires; negotiate security vendor contracts.",
       ],
     },
     {
@@ -64,8 +64,7 @@ export const wellthy = {
       ],
       resume: [
         "Led an AI security audit of the LLM platform before a major enterprise launch (threat model, prompt injection, RAG poisoning, tool-call abuse, model DoS) and selected the red-team vendor.",
-        "Selected and deployed an LLM firewall that inspects prompts and responses for PII/PHI and prompt injection; wrote the ADR, handled procurement and routed production model traffic through it.",
-        "Built guardrails for AI coding agents (Claude Code, Cursor): a device-managed production guard, security scanning skills, and background agents that fix vulnerabilities automatically in CI.",
+        "Selected and deployed an LLM firewall that inspects prompts and responses for PII/PHI and prompt injection (wrote the ADR, ran procurement, routed production model traffic through it), and built guardrails for AI coding agents (Claude Code, Cursor): a device-managed production guard, security scanning skills, and background agents that fix vulnerabilities in CI.",
       ],
     },
     {
