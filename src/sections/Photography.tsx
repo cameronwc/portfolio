@@ -1,6 +1,6 @@
 const photos = [
   { src: "photography/DSC03713.jpg", alt: "Landscape photography", width: 2048, height: 1366 },
-  { src: "photography/DJI_0406.jpg", alt: "Aerial drone photography", width: 1500, height: 1500 },
+  { src: "photography/DSC05523.jpg", alt: "Stone path between ruined walls with a mountain beyond", width: 1366, height: 2048 },
   { src: "photography/DSC05353.jpg", alt: "Travel photography", width: 2048, height: 1366 },
   { src: "photography/DSC03037.jpg", alt: "Coastal photography", width: 1500, height: 1000 },
   { src: "photography/DSC05371.jpg", alt: "Adventure photography", width: 2048, height: 1366 },
