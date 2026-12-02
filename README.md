@@ -1,6 +1,6 @@
 # Cameron Cooper — Portfolio
 
-Personal portfolio site for Cameron Cooper, Senior DevSecOps Engineer II (Lead) at Wellthy. Built with React, TypeScript, Vite, Tailwind CSS, and Framer Motion.
+Personal portfolio site and resume for Cameron Cooper. Built with React, TypeScript, Vite, Tailwind CSS, and Framer Motion.
 
 **Live site:** Deployed to GitHub Pages on push to `main`.
 
@@ -27,26 +27,17 @@ The GitHub Actions workflow (`.github/workflows/deploy.yml`) automatically build
 
 ## Resume
 
-Drop your resume PDF at `public/Cameron_Cooper_Resume.pdf` — the Hero section links to it.
+The resume is the `/resume` page, built from the same content files as the home page (`src/content/`). After changing content, run `npm run resume` to rebuild `public/Cameron_Cooper_Resume.pdf` (needs Google Chrome installed) and commit the PDF.
+
+`sh scripts/check-content.sh` fails if wording that must not be published appears in the source.
 
 ## Structure
 
 ```
 src/
-├── components/
-│   ├── Navigation.tsx    # Fixed nav with mobile hamburger
-│   └── Footer.tsx        # Footer with social links
-├── sections/
-│   ├── Hero.tsx          # Full-viewport landing with CTAs
-│   ├── Metrics.tsx       # Key stats bar
-│   ├── About.tsx         # Bio + three pillars
-│   ├── Experience.tsx    # Wellthy (featured) + timeline roles
-│   ├── Leadership.tsx    # Security programs & initiatives
-│   ├── Expertise.tsx     # Categorized skill pills
-│   ├── Certifications.tsx# Certs & licenses with active badges
-│   ├── Projects.tsx      # Side projects & open source
-│   ├── Photography.tsx   # Masonry photo gallery
-│   └── Contact.tsx       # Email, LinkedIn, GitHub
-├── App.tsx
-└── index.css             # Global styles, dot-grid background
+├── content/      # All copy: profile, results, experience, consulting, skills, credentials
+├── components/   # Navigation, Footer, Reveal (scroll fade), ArchitectureDiagram
+├── sections/     # Home page sections, in the order Home.tsx lists them
+├── pages/        # Home, Resume, case study, 404
+└── index.css     # Colour tokens (light and dark), shared classes, print styles
 ```
