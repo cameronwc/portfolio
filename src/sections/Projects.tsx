@@ -1,131 +1,83 @@
-import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
+import { Reveal } from "../components/Reveal";
 
 const projects = [
   {
     name: "Smoke Signal",
-    role: "Creator & Developer",
+    role: "Creator and developer",
     description:
-      "iOS app enabling off-grid group communication by pairing with LoRa radios. Live GPS mapping, end-to-end encrypted messaging, emergency SOS alerts, and GPX route import — all with zero cloud dependency.",
-    impact:
-      "Built with Swift, currently in active development for App Store launch.",
+      "An iOS app for off-grid group communication that pairs with LoRa radios: live GPS mapping, end-to-end encrypted messaging, emergency SOS alerts and GPX route import, with no cloud dependency. Built in Swift.",
     link: "https://usesmokesignal.com",
   },
   {
-    name: "Home Server Platform",
-    role: "Architect & Operator",
+    name: "Home server platform",
+    role: "Architect and operator",
     description:
-      "150TB Unraid virtualization and NAS environment supporting 80+ users with Bitwarden, Nextcloud, Home Assistant, and custom registries.",
-    impact:
-      "30+ Docker services with 99.99% uptime, automated off-site backups, and Cloudflare-protected ingress.",
+      "A 150TB Unraid virtualization and NAS environment for 80+ users, running 30+ Docker services including Bitwarden, Nextcloud and Home Assistant, with automated off-site backups and Cloudflare-protected ingress.",
   },
   {
-    name: "Deauthentication Detector",
-    role: "Hardware Security Developer",
+    name: "GraphQL-Cop",
+    role: "Open-source contributor",
     description:
-      "Raspberry Pi-based device that identifies Wi-Fi deauthentication attacks and surfaces telemetry on likely sources.",
-    impact:
-      "Python, Node.js, MongoDB, and Aircrack-ng for real-time malicious network activity alerts.",
+      "Added cookie authentication and a Dockerfile to the open-source GraphQL security scanner, so it can test authenticated endpoints inside CI pipelines.",
   },
   {
-    name: "GraphQL-Cop (Open Source)",
-    role: "Contributor",
+    name: "Deauthentication detector",
+    role: "Hardware security",
     description:
-      "Added cookie authentication support and Dockerfile to the open-source GraphQL security scanner, improving CI/CD integration for authenticated endpoint testing.",
-    impact:
-      "Contributed upstream to improve the tool's usability in enterprise DevSecOps pipelines.",
+      "A Raspberry Pi device that spots Wi-Fi deauthentication attacks and reports what it can about the source. Python, Node.js, MongoDB and Aircrack-ng.",
   },
 ];
 
 export function Projects() {
   return (
-    <section id="projects" className="py-24 sm:py-32">
+    <section id="work" className="section scroll-mt-16">
       <div className="section-container">
-        <motion.div
-          initial={{ opacity: 0, y: 24 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, amount: 0.3 }}
-          transition={{ duration: 0.6 }}
-        >
-          <p className="font-mono text-sm tracking-[0.2em] text-accent-400">
-            PROJECTS
-          </p>
-          <h2 className="mt-4 text-3xl font-bold tracking-tight text-white sm:text-4xl">
-            Hands-on builds that keep platforms
-            <br className="hidden sm:block" /> secure and resilient.
-          </h2>
-        </motion.div>
+        <p className="eyebrow">Selected work</p>
+        <h2 className="section-title max-w-3xl">
+          One case study, and things I build on my own time.
+        </h2>
 
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, amount: 0.2 }}
-          transition={{ duration: 0.5 }}
-        >
+        <Reveal className="mt-10">
           <Link
             to="/work/ai-remediation"
-            aria-label="AI-Powered Vulnerability Remediation case study"
-            className="gradient-border group mt-12 flex flex-col gap-6 rounded-xl border border-accent-500/20 bg-accent-500/[0.03] p-8 transition-shadow duration-300 hover:shadow-glow sm:flex-row sm:items-center sm:justify-between sm:p-10"
+            className="card group block transition-colors hover:border-accent/60 sm:p-9"
           >
-            <div>
-              <span className="font-mono text-xs tracking-wider text-accent-400">
-                FEATURED CASE STUDY
-              </span>
-              <h3 className="mt-3 text-xl font-bold text-white sm:text-2xl">
-                AI-Powered Vulnerability Remediation
-              </h3>
-              <p className="mt-3 max-w-xl text-sm leading-relaxed text-slate-400">
-                How an automated Claude API pipeline turns vulnerability tickets into
-                reviewed fix pull requests at Wellthy.
-              </p>
-            </div>
-            <span className="inline-flex flex-none items-center gap-2 font-mono text-sm text-accent-400 transition-transform duration-300 group-hover:translate-x-1">
+            <p className="text-sm font-medium text-accent">Case study · Wellthy</p>
+            <h3 className="mt-2 font-serif text-2xl font-semibold text-ink sm:text-3xl">
+              AI-powered vulnerability remediation
+            </h3>
+            <p className="prose-measure mt-3 leading-relaxed text-muted">
+              How a scheduled pipeline on the Claude API turns vulnerability
+              tickets into fix pull requests that engineers review and merge.
+            </p>
+            <span className="text-link mt-5 inline-block">
               Read the case study
-              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-                <path d="M6 3l5 5-5 5" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-              </svg>
             </span>
           </Link>
-        </motion.div>
+        </Reveal>
 
         <div className="mt-6 grid gap-6 sm:grid-cols-2">
-          {projects.map((project, index) => (
-            <motion.article
-              key={project.name}
-              className="glass group flex flex-col rounded-xl p-6 transition-shadow duration-300 hover:border-white/20 hover:shadow-glow-sm"
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, amount: 0.2 }}
-              whileHover={{ y: -4 }}
-              transition={{ duration: 0.5, delay: index * 0.1 }}
-            >
-              <div className="flex items-start justify-between gap-4">
-                <div>
-                  <span className="font-mono text-xs tracking-wider text-accent-400/80">
-                    {project.role}
-                  </span>
-                  <h3 className="mt-2 text-lg font-semibold text-white">
-                    {project.name}
-                  </h3>
-                </div>
-                {"link" in project && project.link && (
-                  <a
-                    href={project.link}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="mt-1 flex-none rounded-md border border-white/[0.08] px-2.5 py-1 text-xs text-slate-400 transition hover:border-white/[0.2] hover:text-white"
-                  >
-                    Visit
-                  </a>
-                )}
-              </div>
-              <p className="mt-3 flex-1 text-sm leading-relaxed text-slate-400">
+          {projects.map((project) => (
+            <Reveal key={project.name} className="card flex flex-col">
+              <p className="text-sm text-muted">{project.role}</p>
+              <h3 className="mt-1 font-serif text-xl font-semibold text-ink">
+                {project.name}
+              </h3>
+              <p className="mt-3 text-[0.95rem] leading-relaxed text-muted">
                 {project.description}
               </p>
-              <p className="mt-4 border-t border-white/[0.06] pt-4 text-sm text-slate-400">
-                {project.impact}
-              </p>
-            </motion.article>
+              {project.link && (
+                <a
+                  href={project.link}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-link mt-auto inline-flex min-h-[44px] items-end pt-3 text-sm"
+                >
+                  usesmokesignal.com
+                </a>
+              )}
+            </Reveal>
           ))}
         </div>
       </div>
