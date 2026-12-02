@@ -17,8 +17,8 @@ export const consulting = {
       body: "One pipeline from every scanner to a ticket with an owner and a deadline, with AI agents doing the triage and drafting the fixes.",
     },
     {
-      title: "Audit and pentest readiness",
-      body: "SOC 2, HIPAA and customer security reviews: controls, evidence, penetration test scoping and remediation.",
+      title: "Pentest and audit preparation",
+      body: "The technical side of SOC 2, HIPAA and customer security reviews: implementing controls, gathering evidence, scoping penetration tests and fixing what they find.",
     },
   ],
   pastClients: [

@@ -25,8 +25,8 @@ function App() {
       <a href="#main" className="skip-link">Skip to content</a>
       <ScrollManager />
       <Navigation />
-      <main id="main" tabIndex={-1} className="outline-none">
-        <AnimatePresence mode="wait">
+      <main id="main" tabIndex={-1} className="min-h-screen outline-none print:min-h-0">
+        <AnimatePresence mode="wait" initial={false}>
           <Routes location={location} key={location.pathname}>
             <Route path="/" element={<Home />} />
             <Route

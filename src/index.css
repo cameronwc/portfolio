@@ -2,6 +2,37 @@
 @tailwind components;
 @tailwind utilities;
 
+/* Self-hosted fonts (SIL Open Font License). Latin subset. */
+@font-face {
+  font-family: "Source Serif 4";
+  src: url("/fonts/source-serif-4-600.woff2") format("woff2");
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Inter";
+  src: url("/fonts/inter.woff2") format("woff2");
+  font-weight: 400 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* System fallbacks scaled to the web fonts' widths, so text does not re-wrap
+   when the web font arrives */
+@font-face {
+  font-family: "CC Georgia Fallback";
+  src: local("Georgia");
+  size-adjust: 93.1%;
+}
+
+@font-face {
+  font-family: "CC Arial Fallback";
+  src: local("Arial");
+  size-adjust: 107.3%;
+}
+
 /* Colour tokens as RGB triplets so Tailwind opacity modifiers work */
 :root {
   color-scheme: light dark;

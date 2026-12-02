@@ -20,21 +20,9 @@
     <meta name="twitter:description" content="Security engineering for a 600-person healthcare company, run by one engineer and a fleet of AI agents. Open to staff and principal security roles, and to consulting engagements." />
     <meta name="twitter:image" content="https://cameroncooper.co/og-image.png" />
     <title>Cameron Cooper — Security engineering, DevSecOps and cloud security</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <!-- Non-blocking font CSS: load as print, swap to all once fetched -->
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap"
-      rel="stylesheet"
-      media="print"
-      onload="this.media='all'"
-    />
-    <noscript>
-      <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap"
-        rel="stylesheet"
-      />
-    </noscript>
+    <!-- Self-hosted fonts, preloaded so the headline paints in its final face -->
+    <link rel="preload" href="/fonts/source-serif-4-600.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin />
   </head>
   <body class="min-h-screen antialiased">
     <div id="root"></div>

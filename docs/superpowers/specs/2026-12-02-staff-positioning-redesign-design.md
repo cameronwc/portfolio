@@ -83,6 +83,14 @@ Cameron's Linear-derived draft (shared as a photo in the working session, not in
 - **Edge and resilience:** backup WAF with automatic failover, all in Terraform, with runbook and cost analysis; primary WAF brought fully under Terraform; CSAM detection at edge and storage.
 - **Security program and compliance:** annual third-party pentests 2023–2026 (web, iOS, Android, AI scope); company threat model with data-flow diagrams; security training platform integrated with the HRIS; evidence for ISO 27001, NIST CSF and an enterprise customer's AI security audit; monitoring for privilege changes and API abuse; SOC 2 Type II audits passed.
 
+## Changes after Cameron's review (2026-12-02)
+
+- **Compliance:** Cameron does not own compliance. The copy says he works with the compliance officer, helps shape controls and supplies technical evidence. No "led and passed" audit claims.
+- **CVS Health:** shown as two titles with a promotion (DevSecOps Engineer, May–Sep 2020; Senior DevSecOps Engineer, Sep 2020 – Jan 2022), as two entries on the resume.
+- **Hero:** larger headline with "one engineer" emphasised, plus a "1 : 600" scope panel.
+- **Resume:** the download button sits beside the name.
+- **Fonts:** self-hosted in `public/fonts` and preloaded, with width-matched system fallbacks, to remove layout shift. Lighthouse: 99–100 in every category on home, resume and case study.
+
 ## Approaches considered
 
 1. **Calm dark.** Keep the dark theme, strip the effects. Smallest change, but still reads as the same site.

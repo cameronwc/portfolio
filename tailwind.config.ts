@@ -7,8 +7,8 @@ const config: Config = {
   theme: {
     extend: {
       fontFamily: {
-        sans: ["Inter", "system-ui", "-apple-system", "Segoe UI", "sans-serif"],
-        serif: ['"Source Serif 4"', "Georgia", "Cambria", "Times New Roman", "serif"],
+        sans: ["Inter", '"CC Arial Fallback"', "system-ui", "-apple-system", "Segoe UI", "sans-serif"],
+        serif: ['"Source Serif 4"', '"CC Georgia Fallback"', "Georgia", "Cambria", "Times New Roman", "serif"],
       },
       colors: {
         page: token("page"),

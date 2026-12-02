@@ -1,4 +1,5 @@
 import { earlierRoles, wellthy } from "../content/experience";
+import type { Role } from "../content/experience";
 import { Reveal } from "../components/Reveal";
 
 function RoleHeader({
@@ -7,13 +8,47 @@ function RoleHeader({
   location,
   period,
   current = false,
+  promotedFrom,
 }: {
   company: string;
   title: string;
   location: string;
   period: string;
   current?: boolean;
+  promotedFrom?: Role["promotedFrom"];
 }) {
+  if (promotedFrom) {
+    const start = promotedFrom.period.split(" – ")[0];
+    const end = period.split(" – ")[1];
+    return (
+      <div>
+        <div className="flex flex-col gap-1 sm:flex-row sm:items-baseline sm:justify-between sm:gap-6">
+          <h3 className="font-serif text-2xl font-semibold text-ink">{company}</h3>
+          <p className="text-sm text-muted sm:flex-none sm:text-right">
+            {start} – {end}
+            <span aria-hidden="true"> · </span>
+            {location}
+          </p>
+        </div>
+        <ol className="mt-4 border-l-2 border-accent pl-5">
+          <li>
+            <p className="font-medium text-ink">
+              {title}
+              <span className="ml-3 inline-block rounded-full bg-accent px-2.5 py-0.5 align-middle text-xs font-semibold text-on-accent">
+                {promotedFrom.note}
+              </span>
+            </p>
+            <p className="text-sm text-muted">{period}</p>
+          </li>
+          <li className="mt-3">
+            <p className="text-ink/85">{promotedFrom.title}</p>
+            <p className="text-sm text-muted">{promotedFrom.period}</p>
+          </li>
+        </ol>
+      </div>
+    );
+  }
+
   return (
     <div className="flex flex-col gap-1 sm:flex-row sm:items-baseline sm:justify-between sm:gap-6">
       <div>

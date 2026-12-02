@@ -13,6 +13,13 @@ export type Role = {
   period: string;
   bullets: string[];
   resume: string[];
+  /** An earlier title at the same company, shown as a promotion */
+  promotedFrom?: {
+    title: string;
+    period: string;
+    note: string;
+    resume: string[];
+  };
 };
 
 export const wellthy = {
@@ -21,7 +28,7 @@ export const wellthy = {
   location: "Huntington Beach, CA",
   period: "Jan 2022 – Present",
   summary:
-    "I run security engineering for a healthcare platform that handles sensitive member data: cloud, application, AI, supply chain, incident response and compliance, as a team of one.",
+    "I run security engineering for a healthcare platform that handles sensitive member data: cloud, application, AI, supply chain and incident response, as a team of one. I work with our compliance officer on controls and audit evidence.",
   resumeLead:
     "Own security engineering as a one-person DevSecOps team for a healthcare company of about 600 employees. In 2026, handled 5x more findings than 2025 with the same headcount, fixed 99.9%+ within SLA, cut average fix time about 3x, and fixed critical and high issues in under a week.",
   themes: [
@@ -100,16 +107,16 @@ export const wellthy = {
       ],
     },
     {
-      name: "Security program and compliance",
+      name: "Security program and compliance support",
       bullets: [
-        "Led and passed multiple SOC 2 Type II audits, and supplied evidence for ISO 27001, NIST CSF, HIPAA and an enterprise customer's AI security audit.",
         "Ran the annual third-party penetration tests from 2023 to 2026 across web, iOS, Android and AI scope: vendor selection, rules of engagement, triage and retest.",
+        "Work with the compliance officer on SOC 2 Type II, ISO 27001, NIST CSF and HIPAA: I help shape the controls and supply the technical evidence, including for an enterprise customer's AI security audit.",
         "Built the company threat model with data-flow and auth diagrams across all product teams, and fed the mitigations into development.",
         "Chose the security training platform and integrated it with the HRIS to track completion. Primary contact for customer security questionnaires and vendor audits, and negotiator on security vendor contracts.",
         "Built monitoring and detection across Sumo Logic, Datadog, PagerDuty and Incident.io, including admin privilege changes, API abuse and audit logging for privileged support access.",
       ],
       resume: [
-        "Led and passed multiple SOC 2 Type II audits; ran annual third-party penetration tests 2023–2026 (web, iOS, Android, AI); supplied evidence for ISO 27001, NIST CSF and HIPAA.",
+        "Ran annual third-party penetration tests 2023–2026 (web, iOS, Android, AI); partner with the compliance officer on SOC 2 Type II, ISO 27001, NIST CSF and HIPAA, shaping controls and supplying the technical evidence.",
         "Built the company threat model (STRIDE) across all product teams, the security training program and the bug bounty program; manage all security incidents and negotiate security vendor contracts.",
       ],
     },
@@ -119,18 +126,27 @@ export const wellthy = {
 export const earlierRoles: Role[] = [
   {
     company: "CVS Health / Aetna Health",
-    title: "DevSecOps Engineer, then Senior DevSecOps Engineer",
+    title: "Senior DevSecOps Engineer",
     location: "Denver, CO",
-    period: "May 2020 – Jan 2022",
+    period: "Sep 2020 – Jan 2022",
+    promotedFrom: {
+      title: "DevSecOps Engineer",
+      period: "May 2020 – Sep 2020",
+      note: "Promoted in four months",
+      resume: [
+        "Ran security reviews, false-positive reviews and remediation with product teams, and built security automation microservices in Python, Node.js and Bash.",
+        "Maintained the secure-by-default Docker images and CircleCI orbs that downstream applications built on, and ran brown-bag sessions on Docker, CI/CD and security.",
+      ],
+    },
     bullets: [
-      "Promoted to Senior within four months and became lead security engineer for Aetna Health DevSecOps, supporting 4,000+ engineers on secure CI/CD, containers, architecture reviews and audits.",
+      "Promoted from DevSecOps Engineer to Senior in four months and became lead security engineer for Aetna Health DevSecOps, supporting 4,000+ engineers on secure CI/CD, containers, architecture reviews and audits.",
       "Built a single portal for configuring every security tool (SAST, DAST, SCA, container and mobile scanning): a React application on AWS, with the automation microservices behind it in Python and Node.js.",
       "Integrated and administered Checkmarx, Snyk, Nexus IQ, Prisma Cloud Compute, OWASP ZAP and Data Theorem, and built an ELK-based SIEM into CVS infrastructure.",
       "Stood up an operations analyst team for the vulnerability management program, including documentation, hiring and training. Ran technical interviews for DevSecOps engineers and security analysts.",
       "Worked with GRC to define and meet HIPAA and PCI DSS controls. Maintained the secure-by-default Docker images and CircleCI orbs that product teams built on.",
     ],
     resume: [
-      "Promoted to Senior within four months; lead security engineer for Aetna Health DevSecOps, supporting 4,000+ engineers on secure CI/CD, containers, architecture reviews and audits.",
+      "Promoted from DevSecOps Engineer in four months to lead security engineer for Aetna Health DevSecOps, supporting 4,000+ engineers on secure CI/CD, containers, architecture reviews and audits.",
       "Built a single portal (React on AWS, Python and Node.js microservices) for configuring every security tool: SAST, DAST, SCA, container and mobile scanning.",
       "Integrated and administered Checkmarx, Snyk, Nexus IQ, Prisma Cloud Compute, OWASP ZAP and Data Theorem; built an ELK-based SIEM.",
       "Stood up an operations analyst team for vulnerability management (documentation, hiring, training) and worked with GRC on HIPAA and PCI DSS controls.",

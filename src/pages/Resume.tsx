@@ -70,17 +70,19 @@ export function Resume() {
   return (
     <PageTransition>
       <div className="bg-page print:bg-white">
-        <div className="section-container py-6 print:hidden">
-          <a href={PDF_URL} className="btn-primary" download>
-            Download PDF
-          </a>
-        </div>
-
-        <article className="resume mx-auto max-w-[8.5in] px-5 pb-16 text-[0.95rem] leading-snug text-ink sm:px-10 print:max-w-none print:p-0">
+        <article className="resume mx-auto max-w-[8.5in] px-5 pb-16 pt-8 text-[0.95rem] leading-snug text-ink sm:px-10 sm:pt-12 print:max-w-none print:p-0">
           <header>
-            <h1 className="font-serif text-3xl font-semibold tracking-tight text-ink print:text-[22pt]">
-              {profile.name}
-            </h1>
+            <div className="flex flex-wrap items-center justify-between gap-x-6 gap-y-3">
+              <h1 className="font-serif text-3xl font-semibold tracking-tight text-ink print:text-[22pt]">
+                {profile.name}
+              </h1>
+              <a href={PDF_URL} className="btn-secondary print:hidden" download>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true" className="mr-2">
+                  <path d="M8 2v8m0 0L5 7m3 3l3-3M3 13h10" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+                </svg>
+                Download PDF
+              </a>
+            </div>
             <p className="mt-0.5 font-medium text-ink">
               Security Engineer: DevSecOps, Cloud Security, Application Security
             </p>
@@ -100,9 +102,20 @@ export function Resume() {
 
           <SectionHeading>Experience</SectionHeading>
           <RoleBlock {...wellthy} bullets={wellthyBullets} />
-          {earlierRoles.map((role) => (
-            <RoleBlock key={role.company} {...role} bullets={role.resume} />
-          ))}
+          {earlierRoles.flatMap((role) => [
+            <RoleBlock key={role.company} {...role} bullets={role.resume} />,
+            ...(role.promotedFrom
+              ? [
+                  <RoleBlock
+                    key={`${role.company}-earlier`}
+                    {...role}
+                    title={role.promotedFrom.title}
+                    period={role.promotedFrom.period}
+                    bullets={role.promotedFrom.resume}
+                  />,
+                ]
+              : []),
+          ])}
 
           <SectionHeading>Skills</SectionHeading>
           <ul className="space-y-0.5">

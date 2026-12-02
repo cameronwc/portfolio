@@ -85,7 +85,7 @@ export const skills = [
     items: ["Okta", "Auth0", "Teleport", "Doppler", "SSO/SAML"],
   },
   {
-    group: "Compliance",
+    group: "Compliance support",
     items: ["SOC 2 Type II", "HIPAA", "ISO 27001", "NIST CSF", "PCI DSS", "GDPR"],
   },
 ];
