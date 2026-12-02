@@ -1,0 +1,136 @@
+import { useEffect } from "react";
+import { PageTransition } from "../components/PageTransition";
+import { usePageMeta } from "../hooks/usePageMeta";
+import { profile } from "../content/profile";
+import { earlierRoles, wellthy } from "../content/experience";
+import { skills } from "../content/skills";
+import { certifications, education } from "../content/credentials";
+
+const PDF_URL = `${import.meta.env.BASE_URL}Cameron_Cooper_Resume.pdf`;
+const stripProtocol = (url: string) => url.replace(/^https?:\/\/(www\.)?/, "");
+
+function SectionHeading({ children }: { children: string }) {
+  return (
+    <h2 className="resume-heading mb-2 mt-5 border-b border-ink/70 pb-0.5 font-serif text-[1.05em] font-semibold uppercase tracking-wide text-ink">
+      {children}
+    </h2>
+  );
+}
+
+function RoleBlock({
+  title,
+  company,
+  location,
+  period,
+  bullets,
+}: {
+  title: string;
+  company: string;
+  location: string;
+  period: string;
+  bullets: string[];
+}) {
+  return (
+    <section className="mt-3 first:mt-0">
+      <div className="resume-keep">
+        <h3 className="font-semibold text-ink">{title}</h3>
+        <p className="text-muted">
+          {company}, {location} | {period}
+        </p>
+      </div>
+      <ul className="resume-list mt-1">
+        {bullets.map((bullet) => (
+          <li key={bullet}>{bullet}</li>
+        ))}
+      </ul>
+    </section>
+  );
+}
+
+export function Resume() {
+  usePageMeta(
+    "Resume — Cameron Cooper",
+    "Resume of Cameron Cooper: security engineering, DevSecOps, cloud security and application security."
+  );
+
+  // The resume is always dark-on-white, on screen and in print
+  useEffect(() => {
+    const root = document.documentElement;
+    root.dataset.theme = "light";
+    return () => {
+      delete root.dataset.theme;
+    };
+  }, []);
+
+  const wellthyBullets = [
+    wellthy.resumeLead,
+    ...wellthy.themes.flatMap((theme) => theme.resume),
+  ];
+
+  return (
+    <PageTransition>
+      <div className="bg-page print:bg-white">
+        <div className="section-container py-6 print:hidden">
+          <a href={PDF_URL} className="btn-primary" download>
+            Download PDF
+          </a>
+        </div>
+
+        <article className="resume mx-auto max-w-[8.5in] px-5 pb-16 text-[0.95rem] leading-snug text-ink sm:px-10 print:max-w-none print:p-0">
+          <header>
+            <h1 className="font-serif text-3xl font-semibold tracking-tight text-ink print:text-[22pt]">
+              {profile.name}
+            </h1>
+            <p className="mt-0.5 font-medium text-ink">
+              Security Engineer: DevSecOps, Cloud Security, Application Security
+            </p>
+            <p className="mt-1 text-muted">
+              <a href={`mailto:${profile.email}`}>{profile.email}</a>
+              {" | "}
+              {profile.phone}
+              {" | "}
+              <a href={profile.linkedin}>{stripProtocol(profile.linkedin)}</a>
+              {" | "}
+              <a href={profile.site}>{stripProtocol(profile.site)}</a>
+            </p>
+          </header>
+
+          <SectionHeading>Summary</SectionHeading>
+          <p>{profile.summary.join(" ")}</p>
+
+          <SectionHeading>Experience</SectionHeading>
+          <RoleBlock {...wellthy} bullets={wellthyBullets} />
+          {earlierRoles.map((role) => (
+            <RoleBlock key={role.company} {...role} bullets={role.resume} />
+          ))}
+
+          <SectionHeading>Skills</SectionHeading>
+          <ul className="space-y-0.5">
+            {skills.map((category) => (
+              <li key={category.group}>
+                <span className="font-semibold">{category.group}: </span>
+                {category.items.join(", ")}
+              </li>
+            ))}
+          </ul>
+
+          <SectionHeading>Certifications</SectionHeading>
+          <ul className="space-y-0.5">
+            {certifications
+              .filter((cert) => cert.resume)
+              .map((cert) => (
+                <li key={cert.name}>
+                  {cert.name}, {cert.issuer}, {cert.year}
+                </li>
+              ))}
+          </ul>
+
+          <SectionHeading>Education</SectionHeading>
+          <p>
+            {education.degree}, {education.school}, {education.year}
+          </p>
+        </article>
+      </div>
+    </PageTransition>
+  );
+}

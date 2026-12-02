@@ -13,6 +13,10 @@ const CaseStudyAIRemediation = lazy(() =>
   }))
 );
 
+const Resume = lazy(() =>
+  import("./pages/Resume").then((m) => ({ default: m.Resume }))
+);
+
 function App() {
   const location = useLocation();
 
@@ -30,6 +34,14 @@ function App() {
               element={
                 <Suspense fallback={null}>
                   <CaseStudyAIRemediation />
+                </Suspense>
+              }
+            />
+            <Route
+              path="/resume"
+              element={
+                <Suspense fallback={null}>
+                  <Resume />
                 </Suspense>
               }
             />

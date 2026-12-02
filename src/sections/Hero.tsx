@@ -14,7 +14,7 @@ export function Hero() {
           {profile.headline}
         </h1>
         <p className="prose-measure mt-6 text-lg leading-relaxed text-muted">
-          I am the {profile.role} at {profile.employer}, where I own cloud,
+          I am a {profile.role} at {profile.employer}, where I own cloud,
           application and AI security for a platform that handles sensitive
           health data. {profile.availability}
         </p>

@@ -6,7 +6,8 @@
   "scripts": {
     "dev": "vite",
     "build": "tsc --noEmit && vite build && cp dist/index.html dist/404.html",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "resume": "sh scripts/build-resume.sh"
   },
   "dependencies": {
     "clsx": "^2.1.0",

@@ -137,3 +137,57 @@ button:focus-visible {
   outline: 2px solid rgb(var(--accent));
   outline-offset: 2px;
 }
+
+/* Resume: plain "•" bullets as real text so PDF text extraction keeps them */
+.resume-list > li {
+  /* Hanging indent with no positioning: positioned items paint late, which
+     scrambles the text order that resume scanners read from the PDF */
+  padding-left: 0.9em;
+  text-indent: -0.9em;
+  margin-top: 0.15em;
+}
+
+.resume-list > li::before {
+  content: "•";
+  display: inline-block;
+  width: 0.9em;
+  text-indent: 0;
+}
+
+.resume a {
+  color: inherit;
+  text-decoration: none;
+}
+
+@page {
+  size: Letter;
+  margin: 0.5in 0.6in;
+}
+
+@media print {
+  html {
+    font-size: 9.5pt;
+  }
+
+  body {
+    background: #fff;
+  }
+
+  .skip-link {
+    display: none;
+  }
+
+  .resume {
+    font-size: 9.5pt;
+    line-height: 1.32;
+  }
+
+  .resume-keep,
+  .resume-heading {
+    break-after: avoid;
+  }
+
+  .resume-list > li {
+    break-inside: avoid;
+  }
+}
