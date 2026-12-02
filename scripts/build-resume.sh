@@ -1,5 +1,6 @@
 #!/bin/sh
-# Builds the site, serves it locally and prints /resume to the committed PDF.
+# Builds the site, serves it locally and prints /resume/ to the committed PDF.
+# The trailing slash matters: vite preview serves the home page for /resume.
 set -e
 cd "$(dirname "$0")/.."
 CHROME="${CHROME:-/Applications/Google Chrome.app/Contents/MacOS/Google Chrome}"
@@ -20,5 +21,5 @@ done
 
 "$CHROME" --headless=new --disable-gpu --no-pdf-header-footer \
   --virtual-time-budget=8000 --print-to-pdf="$OUT" \
-  "http://localhost:$PORT/resume" 2>/dev/null
+  "http://localhost:$PORT/resume/" 2>/dev/null
 echo "wrote $OUT"

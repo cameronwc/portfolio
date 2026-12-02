@@ -1,25 +1,53 @@
 import { Link } from "react-router-dom";
 import { Reveal } from "../components/Reveal";
 
-const projects = [
+const projects: {
+  name: string;
+  role: string;
+  description: string;
+  link?: { href: string; label: string };
+}[] = [
   {
-    name: "Smoke Signal",
-    role: "Creator and developer",
+    name: "Sluice",
+    role: "Creator, open source",
     description:
-      "An iOS app for off-grid group communication that pairs with LoRa radios: live GPS mapping, end-to-end encrypted messaging, emergency SOS alerts and GPX route import, with no cloud dependency. Built in Swift.",
-    link: "https://usesmokesignal.com",
-  },
-  {
-    name: "Home server platform",
-    role: "Architect and operator",
-    description:
-      "A 150TB virtualization and storage environment for 80+ users, running 30+ Docker services with off-site backups and Cloudflare-protected ingress.",
+      "An AI governance control plane for regulated industries. One control plane with three ways in (browser extension, LiteLLM proxy and SDK), a Cedar policy engine, PII and PHI scanning, ClickHouse audit logging and a Next.js dashboard. Apache-2.0.",
+    link: { href: "https://cameronwc.github.io/sluice-ai-website/", label: "Sluice website" },
   },
   {
     name: "GraphQL-Cop",
     role: "Open-source contributor",
     description:
       "Added cookie authentication and a Dockerfile to the open-source GraphQL security scanner, so it can test authenticated endpoints inside CI pipelines.",
+  },
+  {
+    name: "Smoke Signal",
+    role: "Creator and developer",
+    description:
+      "An iOS app for off-grid group communication that pairs with LoRa radios: live GPS mapping, end-to-end encrypted messaging, emergency SOS alerts and GPX route import, with no cloud dependency. Built in Swift.",
+    link: { href: "https://usesmokesignal.com", label: "usesmokesignal.com" },
+  },
+  {
+    name: "Cairn",
+    role: "Creator and developer",
+    description:
+      "Turns a folder of geotagged hike photos into a pair of 3D-printable models, terrain and trail, for a two-colour print with the route raised on the mountain. A Python pipeline of standalone CLI stages. Alpha.",
+  },
+  {
+    name: "iOS apps",
+    role: "Solo developer",
+    description:
+      "LEAP!, a platform jump game live on the App Store. Preplate, a nutrition and meal-planning app, and suzfit, a workout tracker, both built in Swift and SwiftUI and submitted to App Store review in August 2026.",
+    link: {
+      href: "https://apps.apple.com/us/app/leap-platform-jump-game/id6762069983",
+      label: "LEAP! on the App Store",
+    },
+  },
+  {
+    name: "Home server platform",
+    role: "Architect and operator",
+    description:
+      "A 150TB virtualization and storage environment for 80+ users, running 30+ Docker services with off-site backups and Cloudflare-protected ingress.",
   },
 ];
 
@@ -63,12 +91,12 @@ export function Projects() {
               </p>
               {project.link && (
                 <a
-                  href={project.link}
+                  href={project.link.href}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-link mt-auto inline-flex min-h-[44px] items-end pt-3 text-sm"
                 >
-                  usesmokesignal.com
+                  {project.link.label}
                 </a>
               )}
             </Reveal>

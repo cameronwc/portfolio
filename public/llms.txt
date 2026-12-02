@@ -1,0 +1,31 @@
+# Cameron Cooper
+
+> Security engineering lead: DevSecOps, cloud security and application security. Senior DevSecOps Engineer II (Lead) at Wellthy. Open to staff and principal security engineering roles, and to consulting.
+
+Cameron Cooper is the only security engineer at Wellthy, a healthcare company of about 600 employees, where he built and owns the engineering side of the security program and reports to the CTO. He has worked full-time in security and software since 2019, with security consulting work since 2017. He previously worked at CVS Health / Aetna Health and Parsons, and is the author of "Breaking into DevSecOps."
+
+## Key facts
+
+- Current role: Senior DevSecOps Engineer II (Lead) at Wellthy, January 2022 to present
+- Scope: about 50 engineers, 12 AWS accounts, Kubernetes on EKS and about 100 repositories
+- 2026 results: 99.9%+ of vulnerabilities fixed within severity-based SLAs, average fix time about 3x faster than 2025, 5x more findings handled with the same headcount
+- Designed and built an AI vulnerability remediation system on the Claude API and CircleCI; about 95% of its pull requests merge after engineer review
+- Led two cloud security platform migrations and cut security tooling spend about 30% while widening coverage
+- Presents security to the board of directors, investors and the C-suite
+- At CVS Health / Aetna Health: tech lead of a 10-person DevSecOps team whose tooling was adopted across CVS Health engineering
+- Works with the company's compliance officer on SOC 2 Type II, ISO 27001, NIST CSF and HIPAA controls and evidence
+- Author of "Breaking into DevSecOps: A Practical Guide for Launching Your Career in Secure Software Delivery"
+
+## Pages
+
+- [Home](https://cameroncooper.co/): Results, experience, selected work, expertise, consulting and contact
+- [Resume](https://cameroncooper.co/resume): Full resume, with a PDF download
+- [AI-Powered Vulnerability Remediation](https://cameroncooper.co/work/ai-remediation): Case study on an automated remediation pipeline built with the Claude API and CircleCI
+
+## Links
+
+- [GitHub](https://github.com/cameronwc)
+- [LinkedIn](https://www.linkedin.com/in/cameronwc)
+- [Photography portfolio](https://cameroncooperphotography.com)
+- [Book on Amazon](https://www.amazon.com/Breaking-into-DevSecOps-Practical-Launching-ebook/dp/B0GSHSK4H5)
+- Contact: cameron.w.cooper@gmail.com

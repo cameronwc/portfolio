@@ -1,8 +1,8 @@
 import { Link } from "react-router-dom";
+import { Head } from "vite-react-ssg";
 import { PageTransition } from "../components/PageTransition";
 import { ArchitectureDiagram } from "../components/ArchitectureDiagram";
 import { Reveal } from "../components/Reveal";
-import { usePageMeta } from "../hooks/usePageMeta";
 
 const META = [
   { label: "Role", value: "Designed and built it" },
@@ -40,13 +40,45 @@ const OUTCOMES = [
 ];
 
 export function CaseStudyAIRemediation() {
-  usePageMeta(
-    "AI-Powered Vulnerability Remediation — Cameron Cooper",
-    "Case study: an automated vulnerability remediation system using the Claude API and CircleCI, built at Wellthy."
-  );
-
   return (
     <PageTransition>
+      <Head>
+        <title>AI-Powered Vulnerability Remediation — Cameron Cooper</title>
+        <meta name="description" content="Case study: an automated vulnerability remediation system using the Claude API and CircleCI, designed and built at Wellthy." />
+        <meta property="og:title" content="AI-Powered Vulnerability Remediation — Cameron Cooper" />
+        <meta property="og:description" content="Case study: an automated vulnerability remediation system using the Claude API and CircleCI, designed and built at Wellthy." />
+        <meta property="og:url" content="https://cameroncooper.co/work/ai-remediation" />
+        <link rel="canonical" href="https://cameroncooper.co/work/ai-remediation" />
+        <meta name="twitter:title" content="AI-Powered Vulnerability Remediation — Cameron Cooper" />
+        <meta name="twitter:description" content="Case study: an automated vulnerability remediation system using the Claude API and CircleCI, designed and built at Wellthy." />
+        <script type="application/ld+json">
+          {JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "TechArticle",
+            "headline": "AI-Powered Vulnerability Remediation",
+            "description": "Case study: an automated vulnerability remediation system using the Claude API and CircleCI, designed and built at Wellthy.",
+            "image": "https://cameroncooper.co/og-image.png",
+            "mainEntityOfPage": "https://cameroncooper.co/work/ai-remediation",
+            "author": { "@type": "Person", "name": "Cameron Cooper", "url": "https://cameroncooper.co/" },
+            "publisher": { "@type": "Person", "name": "Cameron Cooper", "url": "https://cameroncooper.co/" },
+          })}
+        </script>
+        <script type="application/ld+json">
+          {JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://cameroncooper.co/" },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "AI-Powered Vulnerability Remediation",
+                "item": "https://cameroncooper.co/work/ai-remediation",
+              },
+            ],
+          })}
+        </script>
+      </Head>
       <article>
         <header className="section-container pb-12 pt-10 sm:pb-16 sm:pt-16">
           <Link to="/#work" className="text-link inline-flex min-h-[44px] items-center text-sm">

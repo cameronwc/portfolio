@@ -1,6 +1,6 @@
 import { useEffect } from "react";
+import { Head } from "vite-react-ssg";
 import { PageTransition } from "../components/PageTransition";
-import { usePageMeta } from "../hooks/usePageMeta";
 import { profile } from "../content/profile";
 import { earlierRoles, wellthy } from "../content/experience";
 import { resumeSkills } from "../content/skills";
@@ -48,11 +48,6 @@ function RoleBlock({
 }
 
 export function Resume() {
-  usePageMeta(
-    "Resume — Cameron Cooper",
-    "Resume of Cameron Cooper: security engineering, DevSecOps, cloud security and application security."
-  );
-
   // The resume is always dark-on-white, on screen and in print
   useEffect(() => {
     const root = document.documentElement;
@@ -82,6 +77,16 @@ export function Resume() {
 
   return (
     <PageTransition>
+      <Head>
+        <title>Resume — Cameron Cooper</title>
+        <meta name="description" content="Resume of Cameron Cooper: security engineering, DevSecOps, cloud security and application security." />
+        <link rel="canonical" href="https://cameroncooper.co/resume" />
+        <meta property="og:title" content="Resume — Cameron Cooper" />
+        <meta property="og:description" content="Resume of Cameron Cooper: security engineering, DevSecOps, cloud security and application security." />
+        <meta property="og:url" content="https://cameroncooper.co/resume" />
+        <meta name="twitter:title" content="Resume — Cameron Cooper" />
+        <meta name="twitter:description" content="Resume of Cameron Cooper: security engineering, DevSecOps, cloud security and application security." />
+      </Head>
       <div className="bg-page print:bg-white">
         <article className="resume mx-auto max-w-[8.5in] px-5 pb-16 pt-8 text-[0.95rem] leading-snug text-ink sm:px-10 sm:pt-12 print:max-w-none print:p-0">
           <header>
