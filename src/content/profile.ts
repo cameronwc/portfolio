@@ -13,7 +13,7 @@ export const profile = {
   site: "https://cameroncooper.co",
   summary: [
     "Security engineering lead with 7+ years full-time across DevSecOps, cloud security and application security, and security consulting work since 2017.",
-    "I built and lead security engineering at Wellthy, a healthcare company of about 600 employees, as a one-person DevSecOps team: cloud security, vulnerability management, AI and LLM security, software supply chain and incident response. I present security to the board, investors and the C-suite.",
+    "I am the only security engineer at Wellthy, a healthcare company of about 600 employees, where I built and own the engineering side of the security program, reporting to the CTO: cloud security, vulnerability management, AI and LLM security, software supply chain and incident response. I present security to the board, investors and the C-suite in person.",
     "I cover that scope by building AI agents and automation for the volume work. In 2026 the program handled thousands of findings, 5x more than the year before with the same headcount, fixed 99.9%+ of them within SLA, and cut average fix time about 3x.",
   ],
 };
@@ -21,7 +21,7 @@ export const profile = {
 export const howIWork = [
   {
     title: "One engineer, the whole program",
-    body: "I am the DevSecOps team at Wellthy. About 600 employees, every AWS account and Kubernetes cluster, the application and the security vendors all come through one desk.",
+    body: "I am the only security engineer at Wellthy and report to the CTO. About 600 employees, 50 engineers, 12 AWS accounts, every Kubernetes cluster, around 100 repositories and the security vendors all come through one desk.",
   },
   {
     title: "Agents do the volume work",

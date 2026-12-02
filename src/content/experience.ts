@@ -28,21 +28,20 @@ export const wellthy = {
   location: "Huntington Beach, CA",
   period: "Jan 2022 – Present",
   summary:
-    "I built and lead security engineering for a healthcare platform that handles sensitive member data: cloud, application, AI, supply chain and incident response, as a team of one. I work with our compliance officer on controls and audit evidence.",
+    "I am the only security engineer at a healthcare company of about 600 employees. I built and own the engineering side of its security program, reporting to the CTO: cloud, application, AI, supply chain and incident response across about 50 engineers, 12 AWS accounts, Kubernetes on EKS and about 100 repositories. I work with our compliance officer on controls and audit evidence.",
   resumeLead:
-    "Built and lead security engineering as a one-person DevSecOps team for a healthcare company of about 600 employees. In 2026, handled thousands of findings, 5x more than 2025 with the same headcount, fixed 99.9%+ within SLA, cut average fix time about 3x, and fixed critical and high issues in under a week.",
+    "Sole security engineer for a healthcare company of about 600 employees, reporting to the CTO. Built and own the engineering side of the security program across about 50 engineers, 12 AWS accounts, Kubernetes (EKS) and about 100 repositories.",
   themes: [
     {
       name: "Leadership and influence",
       bullets: [
-        "Present regular security updates to the board of directors, investors and the C-suite.",
-        "Sit on the company's security leadership group with the CISO, CTO, head of infosec, compliance, IT and infrastructure leads, which meets every two weeks. Product designs and roadmaps have changed because of the security issues raised there.",
+        "Report to the CTO and present security updates in person to the board of directors, investors and the C-suite.",
+        "Work in the company's security leadership group as its hands-on engineer, alongside the CISO, CTO, compliance, IT and infrastructure leads. It meets every two weeks, and product designs and roadmaps have changed because of the security issues I raised there.",
         "Cut security tooling spend by about 30% while widening coverage, by consolidating platforms after structured evaluations.",
         "Primary contact for customer security questionnaires and vendor audits, and negotiator on security vendor contracts.",
       ],
       resume: [
-        "Present regular security updates to the board of directors, investors and the C-suite; member of the security leadership group (CISO, CTO, infosec, compliance, IT, infrastructure), where security findings have changed product designs and roadmaps.",
-        "Cut security tooling spend about 30% while widening coverage by consolidating platforms after structured evaluations.",
+        "Report to the CTO and present security in person to the board of directors, investors and the C-suite; in the security leadership group, security findings I raised have changed product designs and roadmaps.",
       ],
     },
     {
@@ -53,8 +52,7 @@ export const wellthy = {
         "Replaced a vendor admission controller with Kubernetes Pod Security Admission, turned on IAM Access Analyzer unused-access findings to drive least privilege, and built the security posture dashboard that leadership reads.",
       ],
       resume: [
-        "Led two cloud security platform migrations: evaluated three CSPM vendors in live AWS proofs of concept (2024), then moved the company to Datadog Cloud Security, App and API Protection and Sensitive Data Scanner across every AWS account, EKS cluster and Azure (2026).",
-        "Ran a two-week parity evaluation of one DevSecOps platform against five existing tools (SAST, SCA, secrets, SBOM, CSPM, Kubernetes runtime) that ended in a go/no-go decision and consolidated tooling.",
+        "Led two cloud security platform migrations: ran three CSPM vendors through live AWS proofs of concept (2024), then evaluated one platform against five existing tools and moved the company to Datadog Cloud Security, App and API Protection and Sensitive Data Scanner across every AWS account, EKS cluster and Azure (2026), cutting security tooling spend about 30% while widening coverage.",
       ],
     },
     {
@@ -75,12 +73,12 @@ export const wellthy = {
       bullets: [
         "Built the company's vulnerability management pipeline. Findings from code scanning, cloud, DAST, penetration tests and runtime land in one system with automatic tickets, SLAs, exceptions and monthly reporting.",
         "Added LLM enrichment to every finding, with PII redaction first: a risk summary, an owner and remediation guidance.",
-        "Designed an AI remediation system that picks up vulnerability tickets, analyzes the codebase and opens fix pull requests. Engineers and I review, validate and improve each one; about 95% merge.",
+        "Designed an AI remediation system that picks up vulnerability tickets, analyzes the codebase and opens fix pull requests: about 30% are application code changes, the rest dependency upgrades. Engineers and I review, validate and improve each one; about 95% merge.",
         "Replaced the DAST scanner after testing six tools, and added GraphQL API security testing to CI.",
       ],
       resume: [
+        "Designed an AI remediation system on the Claude API that turns vulnerability tickets into fix pull requests, about 30% of them application code changes and the rest dependency upgrades; about 95% merge after engineer review.",
         "Built the vulnerability management pipeline: findings from GitHub Advanced Security, cloud, DAST, penetration tests and runtime flow into one system with automatic tickets, SLAs, exceptions and monthly reporting, enriched by an LLM with PII redaction.",
-        "Designed an AI remediation system on the Claude API that turns vulnerability tickets into fix pull requests; about 95% merge after engineer review.",
       ],
     },
     {
@@ -93,7 +91,6 @@ export const wellthy = {
       ],
       resume: [
         "Rolled out container image signing and verification, moved core images to hardened base images, and built a Dependency-Track SBOM program with license enforcement, team ownership mapping and automatic end-of-life tickets.",
-        "Remediated 420+ dependency and end-of-life vulnerabilities across Python, Node, OS and container layers.",
       ],
     },
     {
@@ -105,7 +102,7 @@ export const wellthy = {
         "Run every security incident from triage and containment through root cause and the long-term fix. Started the bug bounty program and resolve every researcher report.",
       ],
       resume: [
-        "Led remediation of an API authorization issue (codebase-wide audit, custom CodeQL query, object-access logging, abuse alerting) and built user session management and revocation.",
+        "Led remediation of an API authorization issue (codebase-wide audit, custom CodeQL query, object-access logging, abuse alerting) and built user session management and revocation; run all security incidents and the bug bounty program.",
       ],
     },
     {
@@ -129,8 +126,7 @@ export const wellthy = {
         "Built monitoring and detection across Sumo Logic, Datadog, PagerDuty and Incident.io, including admin privilege changes, API abuse and audit logging for privileged support access.",
       ],
       resume: [
-        "Ran annual third-party penetration tests 2023–2026 (web, iOS, Android, AI); partner with the compliance officer on SOC 2 Type II, ISO 27001, NIST CSF and HIPAA, shaping controls and supplying the technical evidence.",
-        "Built the company threat model (STRIDE) across all product teams, the security training program and the bug bounty program; manage all security incidents.",
+        "Ran annual third-party penetration tests 2023–2026 (web, iOS, Android, AI), built the company threat model (STRIDE) across all product teams, and partner with the compliance officer on SOC 2 Type II, ISO 27001, NIST CSF and HIPAA controls and evidence.",
       ],
     },
   ] satisfies Theme[],
@@ -152,16 +148,16 @@ export const earlierRoles: Role[] = [
       ],
     },
     bullets: [
-      "Promoted from DevSecOps Engineer to Senior in four months and became lead security engineer for Aetna Health DevSecOps, supporting 4,000+ engineers. When CVS Health integrated Aetna, our team became the security team for all of CVS Health engineering, a Fortune 10 company, and our tools and processes were rolled out to tens of thousands of engineers.",
-      "Led the 10-person DevSecOps team and hired about half of it, mentoring junior engineers who went on to become senior DevSecOps engineers.",
+      "Promoted from DevSecOps Engineer to Senior in four months and became tech lead for Aetna Health DevSecOps, supporting 4,000+ engineers. When CVS Health integrated Aetna, the team's tooling and processes were adopted across CVS Health engineering, a Fortune 10 company with tens of thousands of engineers.",
+      "Tech lead of the 10-person DevSecOps team: hired about half of it and mentored junior engineers who went on to become senior DevSecOps engineers.",
       "Built a single portal for configuring every security tool (SAST, DAST, SCA, container and mobile scanning): a React application on AWS, with the automation microservices behind it in Python and Node.js.",
       "Integrated and administered Checkmarx, Snyk, Nexus IQ, Prisma Cloud Compute, OWASP ZAP and Data Theorem, and built an ELK-based SIEM into CVS infrastructure.",
       "Stood up an operations analyst team for the vulnerability management program, including documentation, hiring and training.",
       "Worked with GRC to define and meet HIPAA and PCI DSS controls. Maintained the secure-by-default Docker images and CircleCI orbs that product teams built on.",
     ],
     resume: [
-      "Promoted from DevSecOps Engineer in four months to lead security engineer for Aetna Health DevSecOps (4,000+ engineers). After the CVS Health integration, the team became the security team for all of CVS Health engineering, a Fortune 10 company, rolling its tools and processes out to tens of thousands of engineers.",
-      "Led the 10-person DevSecOps team and hired about half of it, mentoring junior engineers who went on to become senior DevSecOps engineers.",
+      "Promoted from DevSecOps Engineer in four months to tech lead for Aetna Health DevSecOps (4,000+ engineers). After the CVS Health integration, the team's tooling and processes were adopted across CVS Health engineering, a Fortune 10 company with tens of thousands of engineers.",
+      "Tech lead of the 10-person DevSecOps team: hired about half of it and mentored junior engineers who went on to become senior DevSecOps engineers.",
       "Built a single portal (React on AWS, Python and Node.js microservices) for configuring every security tool: SAST, DAST, SCA, container and mobile scanning.",
       "Integrated and administered Checkmarx, Snyk, Nexus IQ, Prisma Cloud Compute, OWASP ZAP and Data Theorem; built an ELK-based SIEM.",
       "Stood up an operations analyst team for vulnerability management (documentation, hiring, training) and worked with GRC on HIPAA and PCI DSS controls.",

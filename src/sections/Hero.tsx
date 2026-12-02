@@ -1,13 +1,11 @@
 import { Link } from "react-router-dom";
 import { profile } from "../content/profile";
 
-const coverage = [
-  "Cloud",
-  "Application",
-  "AI and LLM",
-  "Supply chain",
-  "Vulnerability management",
-  "Incident response",
+const estate = [
+  { value: "~50", label: "engineers" },
+  { value: "12", label: "AWS accounts" },
+  { value: "~100", label: "repositories" },
+  { value: "EKS", label: "Kubernetes throughout" },
 ];
 
 export function Hero() {
@@ -28,10 +26,10 @@ export function Hero() {
             with AI agents.
           </h1>
           <p className="prose-measure mt-6 text-lg leading-relaxed text-muted sm:text-xl sm:leading-relaxed">
-            I lead security engineering at {profile.employer} as{" "}
-            {profile.role}: cloud, application and AI security for a platform
-            that handles sensitive health data, and the security briefings to
-            its board and executives. {profile.availability}
+            I am the only security engineer at {profile.employer}, reporting
+            to the CTO as {profile.role}. I own cloud, application and AI
+            security for a platform that handles sensitive health data, and I
+            brief its board and executives. {profile.availability}
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
             <Link to="/resume" className="btn-primary">
@@ -60,16 +58,16 @@ export function Hero() {
           <p className="mt-3 text-base leading-snug opacity-80">
             One security engineer for about 600 employees.
           </p>
-          <ul className="mt-7 grid grid-cols-2 gap-x-4 gap-y-2 border-t border-page/20 pt-5 text-sm lg:grid-cols-1">
-            {coverage.map((item) => (
-              <li key={item} className="flex items-center gap-2.5">
-                <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true" className="flex-none opacity-70">
-                  <path d="M2.5 7.5l3 3 6-7" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" />
-                </svg>
-                {item}
-              </li>
+          <dl className="mt-7 grid grid-cols-2 gap-x-6 gap-y-4 border-t border-page/20 pt-5">
+            {estate.map((item) => (
+              <div key={item.label} className="flex flex-col">
+                <dt className="order-2 text-sm opacity-75">{item.label}</dt>
+                <dd className="order-1 font-serif text-2xl font-semibold leading-tight">
+                  {item.value}
+                </dd>
+              </div>
             ))}
-          </ul>
+          </dl>
         </aside>
       </div>
     </section>

@@ -22,7 +22,7 @@ export const results = [
   {
     value: "~95%",
     label: "of agent-written fixes merged",
-    note: "After an engineer reviews, validates and improves each one",
+    note: "About 30% are code changes, the rest dependency upgrades; an engineer reviews every one",
   },
   {
     value: "~30%",

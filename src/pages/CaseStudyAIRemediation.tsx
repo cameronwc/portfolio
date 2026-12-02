@@ -140,8 +140,9 @@ export function CaseStudyAIRemediation() {
               </p>
               <p>
                 Review is where the fix is validated against the real
-                behaviour of the code and, often, improved. About 95% of the
-                agent's pull requests merge after that review. The remainder
+                behaviour of the code and, often, improved. About 70% of the agent's fixes are dependency
+                upgrades and about 30% are changes to application code. About
+                95% of its pull requests merge after review. The remainder
                 are closed or rewritten by hand, which is the system working
                 as designed.
               </p>
