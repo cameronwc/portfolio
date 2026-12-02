@@ -72,11 +72,11 @@ export const wellthy = {
       bullets: [
         "Built the company's vulnerability management pipeline. Findings from code scanning, cloud, DAST, penetration tests and runtime land in one system with automatic tickets, SLAs, exceptions and monthly reporting.",
         "Added LLM enrichment to every finding, with PII redaction first: a risk summary, an owner and remediation guidance.",
-        "Designed an AI remediation system that picks up vulnerability tickets, analyzes the codebase and opens fix pull requests: about 30% are application code changes, the rest dependency upgrades. Engineers and I review, validate and improve each one; about 95% merge.",
+        "Designed and built an AI remediation system that picks up vulnerability tickets, analyzes the codebase and opens fix pull requests: about 30% are application code changes, the rest dependency upgrades. Engineers and I review, validate and improve each one; about 95% merge.",
         "Replaced the DAST scanner after testing six tools, and added GraphQL API security testing to CI.",
       ],
       resume: [
-        "Designed an AI remediation system on the Claude API that turns vulnerability tickets into fix pull requests, about 30% of them application code changes and the rest dependency upgrades; about 95% merge after engineer review.",
+        "Designed and built an AI remediation system on the Claude API that turns vulnerability tickets into fix pull requests, about 30% of them application code changes and the rest dependency upgrades; about 95% merge after engineer review.",
         "Built the vulnerability management pipeline: findings from GitHub Advanced Security, cloud, DAST, penetration tests and runtime flow into one system with automatic tickets, SLAs, exceptions and monthly reporting, enriched by an LLM with PII redaction.",
       ],
     },

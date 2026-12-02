@@ -5,7 +5,7 @@ import { Reveal } from "../components/Reveal";
 import { usePageMeta } from "../hooks/usePageMeta";
 
 const META = [
-  { label: "Role", value: "Architect and lead" },
+  { label: "Role", value: "Designed and built it" },
   { label: "Company", value: "Wellthy" },
   { label: "Stack", value: "Claude API, CircleCI, Python" },
 ];
