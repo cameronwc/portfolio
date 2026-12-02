@@ -3,7 +3,7 @@ import { PageTransition } from "../components/PageTransition";
 import { usePageMeta } from "../hooks/usePageMeta";
 import { profile } from "../content/profile";
 import { earlierRoles, wellthy } from "../content/experience";
-import { skills } from "../content/skills";
+import { resumeSkills } from "../content/skills";
 import { certifications, education } from "../content/credentials";
 
 const PDF_URL = `${import.meta.env.BASE_URL}Cameron_Cooper_Resume.pdf`;
@@ -84,7 +84,7 @@ export function Resume() {
               </a>
             </div>
             <p className="mt-0.5 font-medium text-ink">
-              Security Engineer: DevSecOps, Cloud Security, Application Security
+              Security Engineering Lead: DevSecOps, Cloud Security, Application Security
             </p>
             <p className="mt-1 text-muted">
               <a href={`mailto:${profile.email}`}>{profile.email}</a>
@@ -119,7 +119,7 @@ export function Resume() {
 
           <SectionHeading>Skills</SectionHeading>
           <ul className="space-y-0.5">
-            {skills.map((category) => (
+            {resumeSkills.map((category) => (
               <li key={category.group}>
                 <span className="font-semibold">{category.group}: </span>
                 {category.items.join(", ")}

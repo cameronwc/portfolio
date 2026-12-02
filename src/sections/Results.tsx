@@ -9,13 +9,11 @@ export function Results() {
           Results at Wellthy, 2026
         </h2>
         <Reveal>
-          <dl className="mt-6 grid grid-cols-2 gap-x-6 gap-y-8 md:grid-cols-4 md:gap-x-0">
-            {results.map((result, index) => (
+          <dl className="mt-6 grid grid-cols-2 gap-x-6 gap-y-8 md:grid-cols-3 md:gap-x-10">
+            {results.map((result) => (
               <div
                 key={result.label}
-                className={`flex flex-col md:px-6 ${
-                  index === 0 ? "md:pl-0" : "md:border-l md:border-line"
-                }`}
+                className="flex flex-col border-t border-line pt-4"
               >
                 <dt className="order-2 mt-2 text-sm font-medium text-ink">
                   {result.label}

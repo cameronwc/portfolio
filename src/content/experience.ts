@@ -28,10 +28,23 @@ export const wellthy = {
   location: "Huntington Beach, CA",
   period: "Jan 2022 – Present",
   summary:
-    "I run security engineering for a healthcare platform that handles sensitive member data: cloud, application, AI, supply chain and incident response, as a team of one. I work with our compliance officer on controls and audit evidence.",
+    "I built and lead security engineering for a healthcare platform that handles sensitive member data: cloud, application, AI, supply chain and incident response, as a team of one. I work with our compliance officer on controls and audit evidence.",
   resumeLead:
-    "Own security engineering as a one-person DevSecOps team for a healthcare company of about 600 employees. In 2026, handled 5x more findings than 2025 with the same headcount, fixed 99.9%+ within SLA, cut average fix time about 3x, and fixed critical and high issues in under a week.",
+    "Built and lead security engineering as a one-person DevSecOps team for a healthcare company of about 600 employees. In 2026, handled thousands of findings, 5x more than 2025 with the same headcount, fixed 99.9%+ within SLA, cut average fix time about 3x, and fixed critical and high issues in under a week.",
   themes: [
+    {
+      name: "Leadership and influence",
+      bullets: [
+        "Present regular security updates to the board of directors, investors and the C-suite.",
+        "Sit on the company's security leadership group with the CISO, CTO, head of infosec, compliance, IT and infrastructure leads, which meets every two weeks. Product designs and roadmaps have changed because of the security issues raised there.",
+        "Cut security tooling spend by about 30% while widening coverage, by consolidating platforms after structured evaluations.",
+        "Primary contact for customer security questionnaires and vendor audits, and negotiator on security vendor contracts.",
+      ],
+      resume: [
+        "Present regular security updates to the board of directors, investors and the C-suite; member of the security leadership group (CISO, CTO, infosec, compliance, IT, infrastructure), where security findings have changed product designs and roadmaps.",
+        "Cut security tooling spend about 30% while widening coverage by consolidating platforms after structured evaluations.",
+      ],
+    },
     {
       name: "Cloud security platform",
       bullets: [
@@ -62,12 +75,12 @@ export const wellthy = {
       bullets: [
         "Built the company's vulnerability management pipeline. Findings from code scanning, cloud, DAST, penetration tests and runtime land in one system with automatic tickets, SLAs, exceptions and monthly reporting.",
         "Added LLM enrichment to every finding, with PII redaction first: a risk summary, an owner and remediation guidance.",
-        "Designed an AI remediation system that picks up vulnerability tickets, analyzes the codebase and opens fix pull requests for engineers to review.",
+        "Designed an AI remediation system that picks up vulnerability tickets, analyzes the codebase and opens fix pull requests. Engineers and I review, validate and improve each one; about 95% merge.",
         "Replaced the DAST scanner after testing six tools, and added GraphQL API security testing to CI.",
       ],
       resume: [
         "Built the vulnerability management pipeline: findings from GitHub Advanced Security, cloud, DAST, penetration tests and runtime flow into one system with automatic tickets, SLAs, exceptions and monthly reporting, enriched by an LLM with PII redaction.",
-        "Designed an AI remediation system on the Claude API that turns vulnerability tickets into fix pull requests for engineer review.",
+        "Designed an AI remediation system on the Claude API that turns vulnerability tickets into fix pull requests; about 95% merge after engineer review.",
       ],
     },
     {
@@ -112,12 +125,12 @@ export const wellthy = {
         "Ran the annual third-party penetration tests from 2023 to 2026 across web, iOS, Android and AI scope: vendor selection, rules of engagement, triage and retest.",
         "Work with the compliance officer on SOC 2 Type II, ISO 27001, NIST CSF and HIPAA: I help shape the controls and supply the technical evidence, including for an enterprise customer's AI security audit.",
         "Built the company threat model with data-flow and auth diagrams across all product teams, and fed the mitigations into development.",
-        "Chose the security training platform and integrated it with the HRIS to track completion. Primary contact for customer security questionnaires and vendor audits, and negotiator on security vendor contracts.",
+        "Chose the security training platform and integrated it with the HRIS to track completion.",
         "Built monitoring and detection across Sumo Logic, Datadog, PagerDuty and Incident.io, including admin privilege changes, API abuse and audit logging for privileged support access.",
       ],
       resume: [
         "Ran annual third-party penetration tests 2023–2026 (web, iOS, Android, AI); partner with the compliance officer on SOC 2 Type II, ISO 27001, NIST CSF and HIPAA, shaping controls and supplying the technical evidence.",
-        "Built the company threat model (STRIDE) across all product teams, the security training program and the bug bounty program; manage all security incidents and negotiate security vendor contracts.",
+        "Built the company threat model (STRIDE) across all product teams, the security training program and the bug bounty program; manage all security incidents.",
       ],
     },
   ] satisfies Theme[],
@@ -140,7 +153,7 @@ export const earlierRoles: Role[] = [
     },
     bullets: [
       "Promoted from DevSecOps Engineer to Senior in four months and became lead security engineer for Aetna Health DevSecOps, supporting 4,000+ engineers. When CVS Health integrated Aetna, our team became the security team for all of CVS Health engineering, a Fortune 10 company, and our tools and processes were rolled out to tens of thousands of engineers.",
-      "Led and grew the DevSecOps team: hired junior engineers and mentored them into senior DevSecOps engineers.",
+      "Led the 10-person DevSecOps team and hired about half of it, mentoring junior engineers who went on to become senior DevSecOps engineers.",
       "Built a single portal for configuring every security tool (SAST, DAST, SCA, container and mobile scanning): a React application on AWS, with the automation microservices behind it in Python and Node.js.",
       "Integrated and administered Checkmarx, Snyk, Nexus IQ, Prisma Cloud Compute, OWASP ZAP and Data Theorem, and built an ELK-based SIEM into CVS infrastructure.",
       "Stood up an operations analyst team for the vulnerability management program, including documentation, hiring and training.",
@@ -148,7 +161,7 @@ export const earlierRoles: Role[] = [
     ],
     resume: [
       "Promoted from DevSecOps Engineer in four months to lead security engineer for Aetna Health DevSecOps (4,000+ engineers). After the CVS Health integration, the team became the security team for all of CVS Health engineering, a Fortune 10 company, rolling its tools and processes out to tens of thousands of engineers.",
-      "Led and grew the DevSecOps team: hired and mentored junior engineers who went on to become senior DevSecOps engineers.",
+      "Led the 10-person DevSecOps team and hired about half of it, mentoring junior engineers who went on to become senior DevSecOps engineers.",
       "Built a single portal (React on AWS, Python and Node.js microservices) for configuring every security tool: SAST, DAST, SCA, container and mobile scanning.",
       "Integrated and administered Checkmarx, Snyk, Nexus IQ, Prisma Cloud Compute, OWASP ZAP and Data Theorem; built an ELK-based SIEM.",
       "Stood up an operations analyst team for vulnerability management (documentation, hiring, training) and worked with GRC on HIPAA and PCI DSS controls.",
@@ -171,16 +184,16 @@ export const earlierRoles: Role[] = [
   },
   {
     company: "Formulated, LLC",
-    title: "Founder and Software Engineer",
+    title: "Founder and Software Engineer (part-time)",
     location: "Denver, CO",
     period: "Jan 2017 – May 2020",
     bullets: [
-      "Ran a consultancy doing security reviews, penetration tests and audits, alongside full-stack builds for small businesses.",
+      "Ran a part-time consultancy alongside my degree, doing security reviews, penetration tests and audits, plus full-stack builds for small businesses.",
       "Raised one client's lead conversion rate by 79%, worth $300k in added revenue.",
       "Built CI/CD pipelines so clients could ship updates quickly and safely.",
     ],
     resume: [
-      "Ran a consultancy delivering security reviews, penetration tests and audits, plus full-stack web applications and CI/CD pipelines for small businesses.",
+      "Ran a part-time consultancy alongside my degree, delivering security reviews, penetration tests and audits, plus full-stack web applications and CI/CD pipelines for small businesses.",
       "Raised one client's lead conversion rate by 79%, worth $300k in added revenue.",
     ],
   },

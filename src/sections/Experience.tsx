@@ -77,7 +77,7 @@ export function Experience() {
       <div className="section-container">
         <p className="eyebrow">Experience</p>
         <h2 className="section-title max-w-3xl">
-          9+ years securing software in healthcare, enterprise and defense.
+          Securing software since 2017, in healthcare, enterprise and defense.
         </h2>
 
         <Reveal className="card mt-10 sm:p-9">

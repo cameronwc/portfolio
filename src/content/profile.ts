@@ -3,7 +3,7 @@ export const profile = {
   role: "Senior DevSecOps Engineer II",
   employer: "Wellthy",
   headline:
-    "Security engineering for a 600-person healthcare company, run by one engineer and a fleet of AI agents.",
+    "I built and run security engineering for a 600-person healthcare company, as one engineer with AI agents.",
   availability:
     "Open to staff and principal security roles, and to consulting engagements.",
   email: "cameron.w.cooper@gmail.com",
@@ -12,9 +12,9 @@ export const profile = {
   github: "https://github.com/cameronwc",
   site: "https://cameroncooper.co",
   summary: [
-    "Security engineer with 9+ years across DevSecOps, cloud security and application security.",
-    "I am the one-person DevSecOps team at Wellthy, a healthcare company of about 600 employees, and own all of security engineering: cloud security, vulnerability management, AI and LLM security, software supply chain and incident response.",
-    "I cover that scope by building AI agents and automation for the volume work. In 2026 the program handled 5x more findings than the year before with the same headcount, fixed 99.9%+ of them within SLA, and cut average fix time about 3x.",
+    "Security engineering lead with 7+ years full-time across DevSecOps, cloud security and application security, and security consulting work since 2017.",
+    "I built and lead security engineering at Wellthy, a healthcare company of about 600 employees, as a one-person DevSecOps team: cloud security, vulnerability management, AI and LLM security, software supply chain and incident response. I present security to the board, investors and the C-suite.",
+    "I cover that scope by building AI agents and automation for the volume work. In 2026 the program handled thousands of findings, 5x more than the year before with the same headcount, fixed 99.9%+ of them within SLA, and cut average fix time about 3x.",
   ],
 };
 
@@ -25,10 +25,10 @@ export const howIWork = [
   },
   {
     title: "Agents do the volume work",
-    body: "Findings from scanners, penetration tests and the cloud land in one pipeline. AI agents enrich each one, open a ticket with an owner and a deadline, and for many dependency and code issues write the fix as a pull request. That is how the program absorbed 5x more findings in a year without adding people.",
+    body: "Findings from scanners, penetration tests and the cloud land in one pipeline. AI agents enrich each one, open a ticket with an owner and a deadline, and write the fix as a pull request. That is how the program absorbed 5x more findings in a year, thousands in all, without adding people.",
   },
   {
     title: "People keep the judgment",
-    body: "Engineers review and merge every fix. My time goes to what automation can't decide: threat models, architecture reviews, vendor choices, incident calls, and the security questions customers ask.",
+    body: "The agents get it wrong sometimes, so engineers and I review, validate and improve every fix before it merges; about 95% do. The rest of my time goes to what automation can't decide: threat models, architecture reviews, vendor choices, incident calls, and briefing the board and executives.",
   },
 ];

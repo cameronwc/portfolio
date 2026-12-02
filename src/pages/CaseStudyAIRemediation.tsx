@@ -29,14 +29,14 @@ const STEPS = [
   },
   {
     title: "Human review",
-    body: "An engineer reviews, validates and merges every fix. Nothing ships without a person approving it.",
+    body: "An engineer or I review, validate and often improve every fix before it merges. Nothing ships without a person approving it.",
   },
 ];
 
 const OUTCOMES = [
+  { value: "~95%", label: "of agent pull requests merged after review" },
   { value: "99.9%+", label: "fixed within SLA in 2026" },
   { value: "~3x", label: "faster average fix time than 2025" },
-  { value: "5x", label: "more findings, same headcount" },
 ];
 
 export function CaseStudyAIRemediation() {
@@ -129,12 +129,32 @@ export function CaseStudyAIRemediation() {
           </div>
         </section>
 
+        <section className="section">
+          <div className="section-container">
+            <h2 className="eyebrow">Why a human stays in the loop</h2>
+            <div className="prose-measure mt-5 space-y-4 text-lg leading-relaxed text-ink/85">
+              <p>
+                The agent gets things wrong. It has produced fixes that were
+                incorrect, and that is the reason every pull request it opens
+                is read by an engineer or by me before anything merges.
+              </p>
+              <p>
+                Review is where the fix is validated against the real
+                behaviour of the code and, often, improved. About 95% of the
+                agent's pull requests merge after that review. The remainder
+                are closed or rewritten by hand, which is the system working
+                as designed.
+              </p>
+            </div>
+          </div>
+        </section>
+
         <section className="section bg-surface">
           <div className="section-container">
             <h2 className="eyebrow">Outcomes</h2>
             <p className="prose-measure mt-5 text-lg leading-relaxed text-ink/85">
               The system is part of how the security program kept fixing
-              vulnerabilities on time while the volume of findings grew and the
+              vulnerabilities on time while the volume of findings grew 5x and the
               security team stayed at one person.
             </p>
             <dl className="mt-10 grid gap-8 sm:grid-cols-3">

@@ -91,6 +91,17 @@ Cameron's Linear-derived draft (shared as a photo in the working session, not in
 - **Resume:** the download button sits beside the name.
 - **Fonts:** self-hosted in `public/fonts` and preloaded, with width-matched system fallbacks, to remove layout shift. Lighthouse: 99–100 in every category on home, resume and case study.
 
+## Changes after the independent hiring review (2026-12-02)
+
+Facts supplied by Cameron: he is the lead at Wellthy; he presents security to the board, investors and C-suite; he sits on a security leadership group that meets every two weeks, and designs and roadmaps have changed because of it; tooling spend fell about 30% with wider coverage; findings run in the thousands per year; agents write the fixes and about 95% merge after human review, which exists because the agent has produced bad fixes; at CVS he led a team of 10 and hired about half; Formulated was part-time alongside his degree.
+
+- Hero reframed to "I built and run security engineering for a 600-person healthcare company, as one engineer with AI agents."
+- Results strip has six figures, adding "~95% of agent-written fixes merged" and "~30% lower security tooling spend". Finding volume is published only as "thousands".
+- New first Wellthy theme, "Leadership and influence".
+- Case study gains "Why a human stays in the loop".
+- "9+ years" replaced by "7+ years full-time … consulting since 2017".
+- Resume skills cut to four lines.
+
 ## Approaches considered
 
 1. **Calm dark.** Keep the dark theme, strip the effects. Smallest change, but still reads as the same site.

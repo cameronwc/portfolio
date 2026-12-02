@@ -89,3 +89,63 @@ export const skills = [
     items: ["SOC 2 Type II", "HIPAA", "ISO 27001", "NIST CSF", "PCI DSS", "GDPR"],
   },
 ];
+
+/** Compact version for the resume */
+export const resumeSkills = [
+  {
+    group: "Security",
+    items: [
+      "Cloud security (AWS, Azure, Kubernetes)",
+      "CSPM (cloud security posture management)",
+      "Application security",
+      "SAST",
+      "DAST",
+      "SCA",
+      "SBOM",
+      "Container image signing",
+      "Threat modeling (STRIDE)",
+      "Vulnerability management",
+      "Penetration testing",
+      "Incident response",
+      "AI and LLM security",
+    ],
+  },
+  {
+    group: "Tools",
+    items: [
+      "Datadog Cloud Security",
+      "Wiz",
+      "GitHub Advanced Security",
+      "CodeQL",
+      "Snyk",
+      "Checkmarx",
+      "Dependency-Track",
+      "Cloudflare",
+      "Okta",
+      "Auth0",
+      "Sumo Logic",
+      "PagerDuty",
+    ],
+  },
+  {
+    group: "Engineering",
+    items: [
+      "Terraform",
+      "Python",
+      "TypeScript",
+      "Node.js",
+      "Bash",
+      "Docker",
+      "CircleCI",
+      "GitHub Actions",
+      "Claude API",
+      "Claude Code",
+      "GraphQL",
+      "PostgreSQL",
+    ],
+  },
+  {
+    group: "Frameworks",
+    items: ["SOC 2 Type II", "HIPAA", "ISO 27001", "NIST CSF", "PCI DSS"],
+  },
+];

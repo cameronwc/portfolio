@@ -2,7 +2,7 @@ export const results = [
   {
     value: "99.9%+",
     label: "fixed within SLA",
-    note: "Vulnerabilities across code, cloud and containers in 2026",
+    note: "Of thousands of findings a year across code, cloud and containers, against deadlines set by severity",
   },
   {
     value: "~3x",
@@ -18,5 +18,15 @@ export const results = [
     value: "5x",
     label: "more findings handled",
     note: "Year over year, with the same headcount: one",
+  },
+  {
+    value: "~95%",
+    label: "of agent-written fixes merged",
+    note: "After an engineer reviews, validates and improves each one",
+  },
+  {
+    value: "~30%",
+    label: "lower security tooling spend",
+    note: "With wider coverage, after consolidating platforms",
   },
 ];

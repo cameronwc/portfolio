@@ -20,15 +20,18 @@ export function Hero() {
             <span aria-hidden="true"> · </span>
             DevSecOps and cloud security
           </p>
-          <h1 className="mt-5 font-serif text-[2.5rem] font-semibold leading-[1.05] tracking-tight text-ink sm:text-6xl lg:text-[4.25rem]">
-            Security engineering for a 600-person healthcare company, run by{" "}
-            <em className="text-accent">one engineer</em> and a fleet of AI
-            agents.
+          <h1 className="mt-5 font-serif text-[2.5rem] font-semibold leading-[1.05] tracking-tight text-ink sm:text-6xl lg:text-[3.75rem]">
+            I built and run security engineering for a{" "}
+            <span className="whitespace-nowrap">600-person</span> healthcare
+            company, as{" "}
+            <em className="whitespace-nowrap text-accent">one engineer</em>{" "}
+            with AI agents.
           </h1>
           <p className="prose-measure mt-6 text-lg leading-relaxed text-muted sm:text-xl sm:leading-relaxed">
-            I am a {profile.role} at {profile.employer}, where I own cloud,
-            application and AI security for a platform that handles sensitive
-            health data. {profile.availability}
+            I lead security engineering at {profile.employer} as{" "}
+            {profile.role}: cloud, application and AI security for a platform
+            that handles sensitive health data, and the security briefings to
+            its board and executives. {profile.availability}
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
             <Link to="/resume" className="btn-primary">
